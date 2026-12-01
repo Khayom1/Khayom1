@@ -34,7 +34,7 @@ I value engineering that is **testable, privacy-conscious, accessible, and hones
 ## 02 / PROJECT CONSTELLATION
 
 <div align="center">
-<img src="assets/veyrost-tajikistan-wave-constellation.svg" width="100%" alt="Rotating planet with Tajikistan as the signal origin and animated waves spreading across the globe into the project constellation"/>
+<img src="assets/veyrost-neural-constellation.svg" width="100%" alt="A new crystalline VEYROST engineering core connected to its project systems through animated fiber-optic data paths"/>
 </div>
 
 ## 03 / FEATURED SYSTEMS
