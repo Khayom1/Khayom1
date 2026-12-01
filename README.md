@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:06111f,45:073b50,100:0b8278&height=170&section=header&text=VEYROST&fontSize=48&fontColor=55E6D5&fontAlignY=38&desc=ENGINEERING%20DIVISION%20%2F%2F%20INDEPENDENT%20BUILDER&descAlignY=62&descSize=14&animation=twinkling" width="100%" alt="Animated VEYROST engineering division header"/>
+
 <table width="100%">
 <tr>
 <td width="62%" valign="middle" align="left">
@@ -20,7 +22,7 @@
 </tr>
 </table>
 
-<a href="https://github.com/Khayom1"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;weight=700&amp;size=17&amp;duration=2400&amp;pause=650&amp;color=55E6D5&amp;center=true&amp;vCenter=true&amp;width=900&amp;lines=Designing+Intelligent+Android+Systems;Building+AI+Assistants+%26+Developer+Tools;Exploring+Security%2C+Automation+%26+MCP;Engineering+Useful+Technology+From+Tajikistan" alt="Animated engineering statement"/></a>
+<a href="https://github.com/Khayom1"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;weight=700&amp;size=17&amp;duration=2200&amp;pause=500&amp;color=55E6D5&amp;center=true&amp;vCenter=true&amp;width=900&amp;lines=Designing+Intelligent+Android+Systems;Building+AI+Assistants+%26+Developer+Tools;Exploring+Security%2C+Automation+%26+MCP;Engineering+Useful+Technology+From+Tajikistan" alt="Animated engineering statement"/></a>
 
 <p>
   <a href="https://github.com/Khayom1"><img src="https://img.shields.io/badge/GITHUB-KHAYOM1-101a2a?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub"/></a>
@@ -32,6 +34,8 @@
 **KHAYOM ABDURAHMONOV**
 
 *Dentistry student · Independent software developer · Tajikistan 🇹🇯*
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0b8278,50:55e6d5,100:0b8278&height=3&section=footer" width="100%" alt="Teal animated divider"/>
 
 </div>
 ---
