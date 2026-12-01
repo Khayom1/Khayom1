@@ -30,44 +30,31 @@
 <g transform="translate(94 500)" font-family="Consolas,monospace" font-size="12" letter-spacing="1.3"><text x="0" y="0" fill="#56e7dc">DESIGN</text><text x="76" y="0" fill="#607e9d">›</text><text x="96" y="0" fill="#56e7dc">ENGINEER</text><text x="196" y="0" fill="#607e9d">›</text><text x="216" y="0" fill="#56e7dc">VALIDATE</text><text x="310" y="0" fill="#607e9d">›</text><text x="330" y="0" fill="#56e7dc">SHIP</text><rect x="385" y="-13" width="7" height="16" rx="1" fill="#72fff0"><animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/></rect></g>
 </g>
 
-<!-- Earth -->
+<!-- Real NASA Blue Marble rotating Earth, served from Wikimedia Commons -->
 <g>
-<circle cx="1030" cy="290" r="205" fill="#1c83c2" opacity=".14" filter="url(#soft)"/>
-<circle cx="1030" cy="290" r="181" fill="url(#air)" filter="url(#glow)"/>
-<circle cx="1030" cy="290" r="172" fill="url(#sea)" stroke="#8bdfff" stroke-width="1.3"/>
-<g clip-path="url(#earth)">
-<circle cx="1030" cy="290" r="172" fill="url(#sea)"/>
-<g id="landmasses">
-<animateTransform attributeName="transform" type="rotate" from="-2 1030 290" to="358 1030 290" dur="110s" repeatCount="indefinite"/>
-<g fill="url(#land)" stroke="#c4d1a6" stroke-opacity=".55" stroke-width="1.2">
-<!-- North America --><path d="M859 175L875 161 894 158 905 145 925 147 937 158 951 154 965 166 982 168 994 182 1001 197 991 209 980 213 974 229 959 235 953 249 938 252 927 264 911 259 902 246 887 245 880 232 865 225 858 210 847 202Z"/><path d="M928 251L945 249 958 258 966 274 962 289 973 302 965 320 953 335 946 355 932 373 921 362 919 344 909 330 910 311 897 298 900 279 912 267Z"/>
-<!-- Greenland --><path d="M936 119L954 105 974 111 982 126 974 144 956 153 941 143Z"/>
-<!-- South America --><path d="M965 323L982 315 998 321 1007 338 1003 356 1012 372 1004 392 996 411 986 432 975 448 963 439 961 420 951 402 954 382 943 365 949 344Z"/>
-<!-- Europe --><path d="M1013 176L1027 164 1041 169 1052 163 1067 170 1078 181 1070 194 1058 196 1049 207 1034 203 1025 211 1013 200Z"/>
-<!-- Africa --><path d="M1031 216L1051 207 1070 215 1084 231 1080 249 1090 268 1081 289 1074 309 1061 331 1047 345 1035 330 1028 310 1015 295 1018 275 1006 257 1014 237Z"/>
-<!-- Asia --><path d="M1062 158L1081 146 1101 151 1118 145 1138 153 1153 164 1170 163 1184 178 1201 186 1206 201 1193 214 1175 216 1162 228 1145 224 1132 237 1115 230 1101 239 1086 226 1072 222 1064 206 1049 198 1052 180Z"/>
-<!-- India --><path d="M1093 239L1112 235 1127 247 1131 266 1120 282 1114 300 1102 289 1097 271 1085 255Z"/>
-<!-- Southeast Asia and Japan --><path d="M1137 278L1154 273 1165 284 1174 300 1165 309 1150 301 1142 292Z"/><path d="M1187 235L1195 242 1191 253 1183 248ZM1178 266L1185 272 1180 281 1174 276Z"/>
-<!-- Australia --><path d="M1147 346L1166 337 1186 344 1196 359 1188 375 1170 383 1153 374 1142 360Z"/><path d="M1090 331L1096 339 1092 353 1086 346Z"/>
+ <circle cx="1030" cy="290" r="205" fill="#1c83c2" opacity=".18" filter="url(#soft)"/>
+ <image href="https://upload.wikimedia.org/wikipedia/commons/7/7f/Rotating_earth_animated_transparent.gif"
+        x="850" y="110" width="360" height="360"
+        preserveAspectRatio="xMidYMid meet"/>
+ <circle cx="1030" cy="290" r="183" fill="none" stroke="#8ceaff" stroke-opacity=".65" stroke-width="1.6" filter="url(#glow)"/>
+ <ellipse cx="1030" cy="290" rx="244" ry="86" fill="none" stroke="#48dacf" stroke-opacity=".46" stroke-width="1.3" transform="rotate(-28 1030 290)">
+  <animateTransform attributeName="transform" type="rotate" from="-28 1030 290" to="332 1030 290" dur="42s" repeatCount="indefinite"/>
+ </ellipse>
+ <ellipse cx="1030" cy="290" rx="244" ry="86" fill="none" stroke="#8b9dff" stroke-opacity=".3" stroke-width="1.1" transform="rotate(54 1030 290)">
+  <animateTransform attributeName="transform" type="rotate" from="54 1030 290" to="414 1030 290" dur="55s" repeatCount="indefinite"/>
+ </ellipse>
+ <circle cx="1030" cy="290" r="198" fill="none" stroke="url(#cyan)" stroke-width="1.1" stroke-dasharray="2 10" opacity=".7">
+  <animateTransform attributeName="transform" type="rotate" from="0 1030 290" to="360 1030 290" dur="70s" repeatCount="indefinite"/>
+ </circle>
+ <g fill="none" stroke="#64efe4" stroke-width="1.4" opacity=".8">
+  <path d="M1030 84V105M1030 475V496M824 290H845M1215 290H1236"/>
+  <path d="M886 146L901 161M1159 419L1174 434M886 434L901 419M1159 161L1174 146"/>
+ </g>
+ <g font-family="Consolas,monospace" font-size="10" letter-spacing="2" fill="#9bf8ef">
+  <text x="1030" y="62" text-anchor="middle">NASA BLUE MARBLE / ROTATING EARTH</text>
+  <text x="1030" y="532" text-anchor="middle">VEYROST · DIGITAL FRONTIER</text>
+ </g>
 </g>
-<!-- Mountain ranges -->
-<g fill="none" stroke="#e0d8b2" stroke-opacity=".55" stroke-width="2"><path d="M869 187L886 179 899 185 911 176 926 181 939 194"/><path d="M1030 183L1041 178 1052 183 1060 178 1070 185"/><path d="M1060 218L1072 228 1082 224 1091 233 1104 229 1115 238 1127 232 1140 242"/><path d="M1100 254L1110 262 1116 274 1123 281"/><path d="M975 343L983 355 979 368 990 380 984 394"/></g>
-<!-- Atmospheric cloud bands -->
-<g fill="none" stroke="#f5fbff" stroke-linecap="round" filter="url(#cloud)"><path d="M865 193C895 177 916 184 936 176S976 183 989 193" stroke-width="10" opacity=".62"/><path d="M887 222C912 211 931 218 948 209S981 212 1000 225" stroke-width="7" opacity=".52"/><path d="M1004 171C1025 160 1045 169 1061 160S1090 164 1103 176" stroke-width="9" opacity=".6"/><path d="M1030 276C1052 263 1073 270 1090 262S1120 267 1138 278" stroke-width="10" opacity=".62"/><path d="M1060 315C1081 303 1102 312 1118 302S1142 307 1162 319" stroke-width="8" opacity=".5"/><path d="M944 369C964 356 982 363 999 352S1030 358 1044 369" stroke-width="9" opacity=".5"/><path d="M1124 198C1140 187 1159 193 1173 185" stroke-width="7" opacity=".5"/></g>
-</g>
-<!-- Subtle graticule -->
-<g fill="none" stroke="#c2edff" stroke-opacity=".13" stroke-width=".8"><ellipse cx="1030" cy="290" rx="170" ry="58"/><ellipse cx="1030" cy="290" rx="170" ry="115"/><ellipse cx="1030" cy="290" rx="78" ry="170"/><ellipse cx="1030" cy="290" rx="130" ry="170"/></g>
-<!-- Day/night terminator -->
-<path d="M1090 116C1161 145 1201 205 1202 290S1161 436 1090 464C1138 405 1151 348 1151 290S1138 174 1090 116Z" fill="#010918" opacity=".32"/>
-</g>
-<circle cx="1030" cy="290" r="173" fill="none" stroke="#b4efff" stroke-opacity=".75" stroke-width="2.2"/>
-<!-- Orbit paths -->
-<ellipse cx="1030" cy="290" rx="244" ry="86" fill="none" stroke="#48dacf" stroke-opacity=".42" stroke-width="1.3" transform="rotate(-28 1030 290)"><animateTransform attributeName="transform" type="rotate" from="-28 1030 290" to="332 1030 290" dur="42s" repeatCount="indefinite"/></ellipse>
-<ellipse cx="1030" cy="290" rx="244" ry="86" fill="none" stroke="#8b9dff" stroke-opacity=".28" stroke-width="1.1" transform="rotate(54 1030 290)"><animateTransform attributeName="transform" type="rotate" from="54 1030 290" to="414 1030 290" dur="55s" repeatCount="indefinite"/></ellipse>
-<circle cx="1030" cy="290" r="198" fill="none" stroke="url(#cyan)" stroke-width="1.1" stroke-dasharray="2 10" opacity=".65"><animateTransform attributeName="transform" type="rotate" from="0 1030 290" to="360 1030 290" dur="70s" repeatCount="indefinite"/></circle>
-<g font-family="Consolas,monospace" font-size="10" letter-spacing="2" fill="#9bf8ef"><text x="1030" y="62" text-anchor="middle">EARTH OBSERVATION / ORBITAL VIEW</text><text x="1030" y="532" text-anchor="middle">VEYROST · DIGITAL FRONTIER</text></g>
-</g>
-
 <!-- Telemetry -->
 <g font-family="Consolas,monospace"><rect x="1240" y="185" width="150" height="54" rx="7" fill="#071726" stroke="#3bd9d1" stroke-opacity=".65"/><text x="1253" y="204" font-size="9" letter-spacing="1.7" fill="#6d9fb6">PROFILE</text><text x="1253" y="226" font-size="14" font-weight="700" fill="#d9fff9">KH / 001</text><rect x="1240" y="252" width="150" height="54" rx="7" fill="#071726" stroke="#3b9aff" stroke-opacity=".6"/><text x="1253" y="271" font-size="9" letter-spacing="1.7" fill="#6d9fb6">FOCUS</text><text x="1253" y="293" font-size="13" font-weight="700" fill="#d9eaff">AI · MOBILE</text><text x="1376" y="44" text-anchor="end" font-size="10" letter-spacing="2" fill="#7c9ab7">VYR / 2026</text><text x="1376" y="580" text-anchor="end" font-size="10" letter-spacing="2" fill="#7c9ab7">ENGINEERING PROFILE</text></g>
 <rect x="0" y="-80" width="1440" height="75" fill="url(#scan)" opacity=".75"><animateTransform attributeName="transform" type="translate" values="0 0;0 700" dur="9s" repeatCount="indefinite"/></rect>
