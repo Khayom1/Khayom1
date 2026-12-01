@@ -1,44 +1,227 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="510" viewBox="0 0 1440 510" role="img" aria-labelledby="title desc">
-<title id="title">VEYROST project constellation</title>
-<desc id="desc">A high contrast engineering network map connecting VEYROST with its selected Android, AI, security, developer-tool and product projects.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="900" viewBox="0 0 1440 900" role="img" aria-labelledby="title desc">
+<title id="title">VEYROST — The Living Project Constellation</title>
+<desc id="desc">A cinematic, multi-layer holographic command map showing the VEYROST core and twelve connected software projects, with orbital rings, luminous data routes, system cards and animated signal pulses.</desc>
 <defs>
-  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#050b16"/><stop offset="1" stop-color="#0a1b2a"/></linearGradient>
-  <linearGradient id="line" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#28dbce" stop-opacity=".05"/><stop offset=".5" stop-color="#52b7ff" stop-opacity=".9"/><stop offset="1" stop-color="#a28bff" stop-opacity=".05"/></linearGradient>
-  <filter id="glow" x="-80%" y="-80%" width="260%" height="260%"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
-  <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#9cb9d5" stroke-opacity=".055"/></pattern>
+  <linearGradient id="space" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#030813"/><stop offset=".48" stop-color="#071b2b"/><stop offset="1" stop-color="#030a16"/></linearGradient>
+  <linearGradient id="edge" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#35f4df"/><stop offset=".48" stop-color="#55aaff"/><stop offset="1" stop-color="#b08cff"/></linearGradient>
+  <linearGradient id="coreFill" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#123e55"/><stop offset=".48" stop-color="#0b263e"/><stop offset="1" stop-color="#101b3d"/></linearGradient>
+  <radialGradient id="coreAura"><stop stop-color="#38e8dc" stop-opacity=".26"/><stop offset=".45" stop-color="#368eff" stop-opacity=".12"/><stop offset="1" stop-color="#07111e" stop-opacity="0"/></radialGradient>
+  <radialGradient id="planet"><stop stop-color="#b9fff6"/><stop offset=".12" stop-color="#45e5df"/><stop offset=".55" stop-color="#087b9c"/><stop offset="1" stop-color="#061a38"/></radialGradient>
+  <linearGradient id="glass" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#123348" stop-opacity=".94"/><stop offset="1" stop-color="#071522" stop-opacity=".96"/></linearGradient>
+  <linearGradient id="beam" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#42e8dc" stop-opacity="0"/><stop offset=".5" stop-color="#56bfff" stop-opacity=".9"/><stop offset="1" stop-color="#a98aff" stop-opacity="0"/></linearGradient>
+  <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse"><path d="M30 0H0V30" fill="none" stroke="#9ec5e4" stroke-opacity=".055"/><circle cx="0" cy="0" r="1" fill="#62e8df" fill-opacity=".24"/></pattern>
+  <filter id="glow" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  <filter id="soft" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="18"/></filter>
+  <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur in="SourceAlpha" stdDeviation="7" result="b"/><feOffset dy="5"/><feComponentTransfer><feFuncA type="linear" slope=".42"/></feComponentTransfer><feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  <clipPath id="sphere"><circle cx="720" cy="445" r="94"/></clipPath>
+  <g id="nodeDot"><circle r="5" fill="#d8fff9" filter="url(#glow)"/><circle r="11" fill="none" stroke="#5cf1e4" stroke-opacity=".65"><animate attributeName="r" values="7;16;7" dur="3s" repeatCount="indefinite"/><animate attributeName="stroke-opacity" values=".7;0;.7" dur="3s" repeatCount="indefinite"/></circle></g>
 </defs>
-<rect width="1440" height="510" rx="18" fill="url(#bg)"/><rect width="1440" height="510" rx="18" fill="url(#grid)"/>
-<text x="42" y="46" font-family="Consolas,monospace" font-size="12" letter-spacing="3" fill="#6de9dd">PROJECT CONSTELLATION / SYSTEM MAP</text>
-<text x="1398" y="46" text-anchor="end" font-family="Consolas,monospace" font-size="10" letter-spacing="2" fill="#6e8da7">SELECTED BUILDS · NOT A STATUS CLAIM</text>
-<g fill="none" stroke="url(#line)" stroke-width="1.5">
-  <path d="M720 250L180 132M720 250L450 104M720 250L990 104M720 250L1260 132M720 250L180 378M720 250L450 406M720 250L990 406M720 250L1260 378"/>
-  <path d="M180 132L450 104L720 250L990 104L1260 132M180 378L450 406L720 250L990 406L1260 378" stroke-opacity=".32"/>
+
+<!-- Deep space / frame -->
+<rect width="1440" height="900" rx="24" fill="url(#space)"/>
+<rect width="1440" height="900" rx="24" fill="url(#grid)"/>
+<ellipse cx="720" cy="450" rx="590" ry="390" fill="url(#coreAura)"/>
+<path d="M30 84H1410V816H30Z" fill="none" stroke="#3d8293" stroke-opacity=".32"/>
+<path d="M30 112H1410M30 788H1410" stroke="#4ce5dc" stroke-opacity=".18"/>
+<path d="M30 84H190L218 112M1410 84H1250L1222 112M30 816H190L218 788M1410 816H1250L1222 788" fill="none" stroke="url(#edge)" stroke-width="2" opacity=".65"/>
+
+<!-- Star field -->
+<g fill="#b7f8f2">
+  <circle cx="87" cy="235" r="1.5" opacity=".7"><animate attributeName="opacity" values=".2;1;.2" dur="3s" repeatCount="indefinite"/></circle>
+  <circle cx="255" cy="278" r="1.2" opacity=".6"><animate attributeName="opacity" values=".2;.9;.2" dur="4s" repeatCount="indefinite"/></circle>
+  <circle cx="348" cy="185" r="1.4" opacity=".8"><animate attributeName="opacity" values=".2;1;.2" dur="3.7s" repeatCount="indefinite"/></circle>
+  <circle cx="510" cy="300" r="1.2" opacity=".6"/><circle cx="920" cy="280" r="1.4" opacity=".7"/>
+  <circle cx="1080" cy="205" r="1.3" opacity=".6"><animate attributeName="opacity" values=".2;1;.2" dur="2.8s" repeatCount="indefinite"/></circle>
+  <circle cx="1300" cy="260" r="1.5" opacity=".8"/><circle cx="1280" cy="600" r="1.2" opacity=".6"/>
+  <circle cx="1060" cy="730" r="1.5" opacity=".8"><animate attributeName="opacity" values=".2;1;.2" dur="3.4s" repeatCount="indefinite"/></circle>
+  <circle cx="350" cy="700" r="1.2" opacity=".7"/><circle cx="180" cy="650" r="1.5" opacity=".5"/>
 </g>
-<g fill="#6af3e5" filter="url(#glow)">
-  <circle r="4"><animateMotion dur="5s" repeatCount="indefinite" path="M720 250L180 132"/></circle>
-  <circle r="4"><animateMotion dur="4.5s" repeatCount="indefinite" path="M720 250L990 104"/></circle>
-  <circle r="4"><animateMotion dur="5.5s" repeatCount="indefinite" path="M720 250L450 406"/></circle>
-  <circle r="4"><animateMotion dur="6s" repeatCount="indefinite" path="M720 250L1260 378"/></circle>
+
+<!-- Header -->
+<g font-family="Consolas, 'Courier New', monospace">
+  <text x="72" y="58" fill="#65eee2" font-size="14" font-weight="700" letter-spacing="4">VEYROST / PROJECT CONSTELLATION</text>
+  <text x="1368" y="58" fill="#719bb4" font-size="10" text-anchor="end" letter-spacing="2">SYSTEM MAP · 2026</text>
+  <text x="72" y="145" fill="#dffaff" font-size="25" font-weight="700" letter-spacing="2">ONE CORE. MULTIPLE WORLDS.</text>
+  <text x="72" y="170" fill="#7298b1" font-size="11" letter-spacing="2">AN INDEPENDENT ENGINEERING ECOSYSTEM</text>
+  <text x="1368" y="145" fill="#59e9dc" font-size="11" text-anchor="end" letter-spacing="2">12 SELECTED PROJECT NODES</text>
+  <text x="1368" y="170" fill="#7298b1" font-size="10" text-anchor="end" letter-spacing="1.5">LIVE VISUALIZATION / NOT A DEPLOYMENT STATUS</text>
 </g>
-<g transform="translate(720 250)">
-  <circle r="112" fill="#16c9d1" opacity=".055"/>
-  <circle r="92" fill="none" stroke="#46eadb" stroke-opacity=".3"><animate attributeName="r" values="86;98;86" dur="4s" repeatCount="indefinite"/></circle>
-  <circle r="73" fill="none" stroke="#55c7ff" stroke-opacity=".65" stroke-width="1.5" stroke-dasharray="2 8"><animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="26s" repeatCount="indefinite"/></circle>
-  <circle r="59" fill="#0b2637" stroke="#56eee0" stroke-width="2" filter="url(#glow)"/>
-  <path d="M-25 22L0 -28 25 22M-15 -2H15M-34 34H34" fill="none" stroke="#75fff0" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
-  <text x="0" y="78" text-anchor="middle" font-family="Consolas,monospace" font-size="11" font-weight="700" letter-spacing="2" fill="#d8fff9">VEYROST</text>
-  <text x="0" y="94" text-anchor="middle" font-family="Consolas,monospace" font-size="8" letter-spacing="1.7" fill="#83b4c9">CORE INITIATIVE</text>
+
+<!-- Connection web: behind cards -->
+<g fill="none" stroke="url(#beam)" stroke-width="2">
+  <path d="M720 445L190 260L420 250L720 445L1020 250L1250 260"/>
+  <path d="M720 445L190 445L1250 445"/>
+  <path d="M720 445L190 640L420 690L720 445L1020 690L1250 640"/>
+  <path d="M720 445L420 250M720 445L1020 250M720 445L420 690M720 445L1020 690"/>
 </g>
-<g font-family="Segoe UI,Arial,sans-serif" text-anchor="middle">
-  <g><rect x="60" y="91" width="240" height="82" rx="12" fill="#0b1e2d" stroke="#36e2d3" stroke-opacity=".82"/><circle cx="86" cy="117" r="7" fill="#36e2d3"/><text x="180" y="124" font-size="18" font-weight="800" fill="#f0fbff">MISS MINUTES</text><text x="180" y="147" font-size="11" letter-spacing="2" fill="#8eb2c7">ANDROID AI ASSISTANT</text></g>
-  <g><rect x="330" y="63" width="240" height="82" rx="12" fill="#0b1e2d" stroke="#36e2d3" stroke-opacity=".82"/><circle cx="356" cy="89" r="7" fill="#36e2d3"/><text x="450" y="96" font-size="18" font-weight="800" fill="#f0fbff">SHAHRVAND</text><text x="450" y="119" font-size="11" letter-spacing="2" fill="#8eb2c7">HEALTH / COMMUNITY</text></g>
-  <g><rect x="870" y="63" width="240" height="82" rx="12" fill="#0b1e2d" stroke="#63a7ff" stroke-opacity=".82"/><circle cx="896" cy="89" r="7" fill="#63a7ff"/><text x="990" y="96" font-size="18" font-weight="800" fill="#f0fbff">AURA</text><text x="990" y="119" font-size="11" letter-spacing="2" fill="#8eb2c7">HANDS-FREE ANDROID</text></g>
-  <g><rect x="1140" y="91" width="240" height="82" rx="12" fill="#0b1e2d" stroke="#a48cff" stroke-opacity=".82"/><circle cx="1166" cy="117" r="7" fill="#a48cff"/><text x="1260" y="124" font-size="18" font-weight="800" fill="#f0fbff">PIXELFORGE</text><text x="1260" y="147" font-size="11" letter-spacing="2" fill="#8eb2c7">AI GAME DEVELOPMENT</text></g>
-  <g><rect x="60" y="337" width="240" height="82" rx="12" fill="#0b1e2d" stroke="#edbd70" stroke-opacity=".82"/><circle cx="86" cy="363" r="7" fill="#edbd70"/><text x="180" y="370" font-size="18" font-weight="800" fill="#f0fbff">SKILLGUARD</text><text x="180" y="393" font-size="11" letter-spacing="2" fill="#8eb2c7">AI SECURITY SCANNER</text></g>
-  <g><rect x="330" y="365" width="240" height="82" rx="12" fill="#0b1e2d" stroke="#36e2d3" stroke-opacity=".82"/><circle cx="356" cy="391" r="7" fill="#36e2d3"/><text x="450" y="398" font-size="18" font-weight="800" fill="#f0fbff">NETSCOPE</text><text x="450" y="421" font-size="11" letter-spacing="2" fill="#8eb2c7">NETWORK DIAGNOSTICS</text></g>
-  <g><rect x="870" y="365" width="240" height="82" rx="12" fill="#0b1e2d" stroke="#63a7ff" stroke-opacity=".82"/><circle cx="896" cy="391" r="7" fill="#63a7ff"/><text x="990" y="398" font-size="18" font-weight="800" fill="#f0fbff">WAYLINE RADIO</text><text x="990" y="421" font-size="11" letter-spacing="2" fill="#8eb2c7">MULTI-TENANT PLATFORM</text></g>
-  <g><rect x="1140" y="337" width="240" height="82" rx="12" fill="#0b1e2d" stroke="#a48cff" stroke-opacity=".82"/><circle cx="1166" cy="363" r="7" fill="#a48cff"/><text x="1260" y="370" font-size="18" font-weight="800" fill="#f0fbff">TEXTIVO</text><text x="1260" y="393" font-size="11" letter-spacing="2" fill="#8eb2c7">TYPOGRAPHY / MOTION</text></g>
+<g fill="none" stroke="#65e8df" stroke-opacity=".28" stroke-width="1" stroke-dasharray="3 9">
+  <path d="M190 260L420 250L720 445L1020 250L1250 260"/>
+  <path d="M190 640L420 690L720 445L1020 690L1250 640"/>
+  <circle cx="720" cy="445" r="300"/><circle cx="720" cy="445" r="360"/>
 </g>
-<path d="M42 474H1398" stroke="#254b62"/>
-<text x="42" y="493" font-family="Consolas,monospace" font-size="9" letter-spacing="1.5" fill="#6788a2">A NETWORK OF INDEPENDENT BUILDS, EXPERIMENTS AND OPEN-SOURCE CONTRIBUTIONS</text>
+
+<!-- Signal packets -->
+<g fill="#8dfff1" filter="url(#glow)">
+  <circle r="4"><animateMotion dur="5s" repeatCount="indefinite" path="M720 445L190 260"/></circle>
+  <circle r="4"><animateMotion dur="4.4s" repeatCount="indefinite" path="M720 445L420 250"/></circle>
+  <circle r="4"><animateMotion dur="5.4s" repeatCount="indefinite" path="M720 445L1020 250"/></circle>
+  <circle r="4"><animateMotion dur="4.8s" repeatCount="indefinite" path="M720 445L1250 260"/></circle>
+  <circle r="4"><animateMotion dur="5.2s" repeatCount="indefinite" path="M720 445L190 640"/></circle>
+  <circle r="4"><animateMotion dur="4.7s" repeatCount="indefinite" path="M720 445L420 690"/></circle>
+  <circle r="4"><animateMotion dur="5.6s" repeatCount="indefinite" path="M720 445L1020 690"/></circle>
+  <circle r="4"><animateMotion dur="4.9s" repeatCount="indefinite" path="M720 445L1250 640"/></circle>
+</g>
+
+<!-- Central core / orbital architecture -->
+<g>
+  <circle cx="720" cy="445" r="245" fill="none" stroke="#39dace" stroke-opacity=".12"/>
+  <circle cx="720" cy="445" r="220" fill="none" stroke="#50dff0" stroke-opacity=".35" stroke-width="1.3" stroke-dasharray="2 11">
+    <animateTransform attributeName="transform" type="rotate" from="0 720 445" to="360 720 445" dur="70s" repeatCount="indefinite"/>
+  </circle>
+  <ellipse cx="720" cy="445" rx="285" ry="104" transform="rotate(-32 720 445)" fill="none" stroke="#50e8dc" stroke-opacity=".56" stroke-width="1.6">
+    <animateTransform attributeName="transform" type="rotate" from="-32 720 445" to="328 720 445" dur="34s" repeatCount="indefinite"/>
+  </ellipse>
+  <ellipse cx="720" cy="445" rx="285" ry="104" transform="rotate(56 720 445)" fill="none" stroke="#8d9eff" stroke-opacity=".38" stroke-width="1.3">
+    <animateTransform attributeName="transform" type="rotate" from="56 720 445" to="416 720 445" dur="43s" repeatCount="indefinite"/>
+  </ellipse>
+  <circle cx="720" cy="445" r="148" fill="#1edacb" opacity=".055" filter="url(#soft)"/>
+  <circle cx="720" cy="445" r="116" fill="#071a2a" stroke="#4ce6dc" stroke-opacity=".62" stroke-width="1.5"/>
+  <circle cx="720" cy="445" r="103" fill="url(#coreFill)" stroke="#7df8ee" stroke-opacity=".72" stroke-width="2" filter="url(#glow)"/>
+  <circle cx="720" cy="445" r="94" fill="url(#planet)"/>
+  <g clip-path="url(#sphere)">
+    <path d="M626 424Q680 382 738 406T814 394M625 470Q686 444 733 469T817 456M651 500Q704 478 777 497" fill="none" stroke="#c5fff7" stroke-opacity=".3" stroke-width="1.2"/>
+    <ellipse cx="720" cy="445" rx="40" ry="94" fill="none" stroke="#b8fff7" stroke-opacity=".38"/>
+    <ellipse cx="720" cy="445" rx="76" ry="94" fill="none" stroke="#b8fff7" stroke-opacity=".28"/>
+    <path d="M626 445H814M634 410H806M634 480H806" stroke="#b8fff7" stroke-opacity=".24"/>
+    <path d="M650 390L670 382 684 394 681 408 660 416 646 405Z" fill="#70fff0" opacity=".72"/>
+    <path d="M725 415L748 405 770 418 766 437 747 444 736 434Z" fill="#70fff0" opacity=".72"/>
+    <path d="M689 458L711 449 731 460 725 480 704 487 689 474Z" fill="#70fff0" opacity=".62"/>
+    <path d="M758 470L778 462 793 477 783 491 765 490Z" fill="#70fff0" opacity=".62"/>
+    <path d="M626 445L814 445" stroke="#bffff8" stroke-opacity=".45" stroke-dasharray="3 8"/>
+    <path d="M720 350V540" stroke="#bffff8" stroke-opacity=".32" stroke-dasharray="3 8"/>
+  </g>
+  <circle cx="720" cy="445" r="101" fill="none" stroke="#c3fff7" stroke-opacity=".62" stroke-dasharray="1 6">
+    <animateTransform attributeName="transform" type="rotate" from="0 720 445" to="-360 720 445" dur="22s" repeatCount="indefinite"/>
+  </circle>
+  <g font-family="Consolas, monospace" text-anchor="middle">
+    <text x="720" y="565" fill="#e7fffb" font-size="19" font-weight="700" letter-spacing="5">VEYROST</text>
+    <text x="720" y="584" fill="#70a8bc" font-size="9" letter-spacing="3">THE CENTRAL INTELLIGENCE</text>
+  </g>
+  <circle cx="720" cy="445" r="5" fill="#effffb" filter="url(#glow)"><animate attributeName="r" values="4;9;4" dur="2.3s" repeatCount="indefinite"/></circle>
+</g>
+
+<!-- Node cards: upper row -->
+<g font-family="Segoe UI, Arial, sans-serif" filter="url(#shadow)">
+  <g transform="translate(70 205)">
+    <rect width="240" height="104" rx="12" fill="url(#glass)" stroke="#3ce6d7" stroke-opacity=".85" stroke-width="1.5"/>
+    <path d="M12 1H228" stroke="#53fff0" stroke-width="2" opacity=".8"/>
+    <circle cx="25" cy="30" r="7" fill="#45eddb" filter="url(#glow)"/>
+    <text x="45" y="35" fill="#edfffd" font-size="17" font-weight="800" letter-spacing=".8">MISS MINUTES</text>
+    <text x="20" y="62" fill="#82b4c7" font-size="10" letter-spacing="1.7">ANDROID AI ASSISTANT</text>
+    <text x="20" y="83" fill="#4de5d9" font-family="Consolas,monospace" font-size="9" letter-spacing="1.5">VOICE / AGENTS / TOOLS</text>
+    <path d="M195 78h25m-7 -5 7 5 -7 5" fill="none" stroke="#4de5d9" stroke-width="1.2"/>
+  </g>
+  <g transform="translate(330 195)">
+    <rect width="240" height="104" rx="12" fill="url(#glass)" stroke="#3ce6d7" stroke-opacity=".85" stroke-width="1.5"/>
+    <path d="M12 1H228" stroke="#53fff0" stroke-width="2" opacity=".8"/>
+    <circle cx="25" cy="30" r="7" fill="#45eddb" filter="url(#glow)"/>
+    <text x="45" y="35" fill="#edfffd" font-size="17" font-weight="800">SHAHRVAND</text>
+    <text x="20" y="62" fill="#82b4c7" font-size="10" letter-spacing="1.7">TAJIK COMMUNITY PLATFORM</text>
+    <text x="20" y="83" fill="#4de5d9" font-family="Consolas,monospace" font-size="9" letter-spacing="1.5">HEALTH / ACTIVITY / LIFE</text>
+  </g>
+  <g transform="translate(870 195)">
+    <rect width="240" height="104" rx="12" fill="url(#glass)" stroke="#6caeff" stroke-opacity=".9" stroke-width="1.5"/>
+    <path d="M12 1H228" stroke="#7cbcff" stroke-width="2" opacity=".8"/>
+    <circle cx="25" cy="30" r="7" fill="#6caeff" filter="url(#glow)"/>
+    <text x="45" y="35" fill="#eff7ff" font-size="17" font-weight="800">AURA</text>
+    <text x="20" y="62" fill="#82aeca" font-size="10" letter-spacing="1.7">HANDS-FREE ANDROID</text>
+    <text x="20" y="83" fill="#79b8ff" font-family="Consolas,monospace" font-size="9" letter-spacing="1.5">VISION / GESTURE / CONTROL</text>
+  </g>
+  <g transform="translate(1130 205)">
+    <rect width="240" height="104" rx="12" fill="url(#glass)" stroke="#a78cff" stroke-opacity=".9" stroke-width="1.5"/>
+    <path d="M12 1H228" stroke="#b39cff" stroke-width="2" opacity=".8"/>
+    <circle cx="25" cy="30" r="7" fill="#ad91ff" filter="url(#glow)"/>
+    <text x="45" y="35" fill="#f6f1ff" font-size="17" font-weight="800">PIXELFORGE</text>
+    <text x="20" y="62" fill="#9f9ec3" font-size="10" letter-spacing="1.7">AI GAME DEVELOPMENT</text>
+    <text x="20" y="83" fill="#b49aff" font-family="Consolas,monospace" font-size="9" letter-spacing="1.5">CREATE / TEST / REPAIR</text>
+  </g>
+
+  <!-- Middle lateral systems -->
+  <g transform="translate(70 395)">
+    <rect width="240" height="104" rx="12" fill="url(#glass)" stroke="#f0bf72" stroke-opacity=".88" stroke-width="1.5"/>
+    <path d="M12 1H228" stroke="#f4c77e" stroke-width="2" opacity=".8"/>
+    <circle cx="25" cy="30" r="7" fill="#f0bf72" filter="url(#glow)"/>
+    <text x="45" y="35" fill="#fff8ed" font-size="17" font-weight="800">SKILLGUARD</text>
+    <text x="20" y="62" fill="#b5a68d" font-size="10" letter-spacing="1.7">AI SECURITY SCANNER</text>
+    <text x="20" y="83" fill="#f0c77e" font-family="Consolas,monospace" font-size="9" letter-spacing="1.5">AUDIT / DETECT / PROTECT</text>
+  </g>
+  <g transform="translate(1130 395)">
+    <rect width="240" height="104" rx="12" fill="url(#glass)" stroke="#64b8ff" stroke-opacity=".9" stroke-width="1.5"/>
+    <path d="M12 1H228" stroke="#79c6ff" stroke-width="2" opacity=".8"/>
+    <circle cx="25" cy="30" r="7" fill="#68baff" filter="url(#glow)"/>
+    <text x="45" y="35" fill="#eff8ff" font-size="17" font-weight="800">NETSCOPE</text>
+    <text x="20" y="62" fill="#88a9c4" font-size="10" letter-spacing="1.7">NETWORK DIAGNOSTICS</text>
+    <text x="20" y="83" fill="#79c6ff" font-family="Consolas,monospace" font-size="9" letter-spacing="1.5">SCAN / TRACE / ANALYZE</text>
+  </g>
+
+  <!-- Lower row -->
+  <g transform="translate(70 650)">
+    <rect width="240" height="104" rx="12" fill="url(#glass)" stroke="#5ee1d2" stroke-opacity=".85" stroke-width="1.5"/>
+    <path d="M12 1H228" stroke="#53fff0" stroke-width="2" opacity=".8"/>
+    <circle cx="25" cy="30" r="7" fill="#45eddb" filter="url(#glow)"/>
+    <text x="45" y="35" fill="#edfffd" font-size="17" font-weight="800">VEYROST DEVKIT</text>
+    <text x="20" y="62" fill="#82b4c7" font-size="10" letter-spacing="1.7">DEVELOPER TOOLCHAIN</text>
+    <text x="20" y="83" fill="#4de5d9" font-family="Consolas,monospace" font-size="9" letter-spacing="1.5">INSPECT / VALIDATE / BUILD</text>
+  </g>
+  <g transform="translate(330 660)">
+    <rect width="240" height="104" rx="12" fill="url(#glass)" stroke="#e6b46f" stroke-opacity=".85" stroke-width="1.5"/>
+    <path d="M12 1H228" stroke="#e6b46f" stroke-width="2" opacity=".8"/>
+    <circle cx="25" cy="30" r="7" fill="#e6b46f" filter="url(#glow)"/>
+    <text x="45" y="35" fill="#fff8ed" font-size="17" font-weight="800">BOZORCHA</text>
+    <text x="20" y="62" fill="#b5a68d" font-size="10" letter-spacing="1.7">DIGITAL MARKETPLACE</text>
+    <text x="20" y="83" fill="#edc27e" font-family="Consolas,monospace" font-size="9" letter-spacing="1.5">LOCAL COMMERCE / WEB</text>
+  </g>
+  <g transform="translate(870 660)">
+    <rect width="240" height="104" rx="12" fill="url(#glass)" stroke="#71b4ff" stroke-opacity=".85" stroke-width="1.5"/>
+    <path d="M12 1H228" stroke="#71b4ff" stroke-width="2" opacity=".8"/>
+    <circle cx="25" cy="30" r="7" fill="#71b4ff" filter="url(#glow)"/>
+    <text x="45" y="35" fill="#eff8ff" font-size="17" font-weight="800">WAYLINE RADIO</text>
+    <text x="20" y="62" fill="#88a9c4" font-size="10" letter-spacing="1.7">MULTI-TENANT PLATFORM</text>
+    <text x="20" y="83" fill="#79baff" font-family="Consolas,monospace" font-size="9" letter-spacing="1.5">STREAM / ORGANIZE / SERVE</text>
+  </g>
+  <g transform="translate(1130 650)">
+    <rect width="240" height="104" rx="12" fill="url(#glass)" stroke="#a78cff" stroke-opacity=".85" stroke-width="1.5"/>
+    <path d="M12 1H228" stroke="#b39cff" stroke-width="2" opacity=".8"/>
+    <circle cx="25" cy="30" r="7" fill="#ad91ff" filter="url(#glow)"/>
+    <text x="45" y="35" fill="#f6f1ff" font-size="17" font-weight="800">TEXTIVO</text>
+    <text x="20" y="62" fill="#9f9ec3" font-size="10" letter-spacing="1.7">TYPOGRAPHY / MOTION</text>
+    <text x="20" y="83" fill="#b49aff" font-family="Consolas,monospace" font-size="9" letter-spacing="1.5">TYPE / DESIGN / ANIMATE</text>
+  </g>
+</g>
+
+<!-- Additional system satellites -->
+<g font-family="Consolas, monospace" font-size="10" letter-spacing="1.4">
+  <g transform="translate(440 365)">
+    <rect width="130" height="38" rx="19" fill="#091a2b" stroke="#5bded6" stroke-opacity=".55"/>
+    <circle cx="17" cy="19" r="4" fill="#57eadc"/><text x="32" y="23" fill="#bcece9">COC-AI-AGENT</text>
+  </g>
+  <g transform="translate(870 365)">
+    <rect width="130" height="38" rx="19" fill="#091a2b" stroke="#a48aff" stroke-opacity=".55"/>
+    <circle cx="17" cy="19" r="4" fill="#a48aff"/><text x="32" y="23" fill="#d8caff">CHASHMA</text>
+  </g>
+  <path d="M570 384L635 416M870 384L805 416" stroke="#8aabbd" stroke-opacity=".45" stroke-dasharray="3 5"/>
+</g>
+
+<!-- Bottom telemetry footer -->
+<path d="M72 798H1368" stroke="#2b5369"/>
+<g font-family="Consolas, monospace">
+  <text x="72" y="832" fill="#64e8dd" font-size="11" letter-spacing="2">ENGINEERING DOMAINS</text>
+  <text x="72" y="855" fill="#8caabd" font-size="10" letter-spacing="1.3">ANDROID  /  ARTIFICIAL INTELLIGENCE  /  SECURITY  /  WEB  /  DEVELOPER TOOLS</text>
+  <text x="1368" y="832" fill="#64e8dd" font-size="11" text-anchor="end" letter-spacing="2">BUILT FROM TAJIKISTAN</text>
+  <text x="1368" y="855" fill="#8caabd" font-size="10" text-anchor="end" letter-spacing="1.3">INDEPENDENT BUILDS · OPEN SOURCE · CONTINUOUS LEARNING</text>
+</g>
+<rect x="0" y="0" width="1440" height="3" fill="url(#edge)" opacity=".9"/>
+<rect x="0" y="-80" width="1440" height="70" fill="#4af5e4" opacity=".055">
+  <animateTransform attributeName="transform" type="translate" values="0 0;0 990" dur="10s" repeatCount="indefinite"/>
+</rect>
 </svg>
