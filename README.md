@@ -1,209 +1,200 @@
 <div align="center">
 
-<img src="assets/profile-banner.svg" width="100%" alt="Khayom Abdurahmonov — VEYROST animated engineering banner"/>
+<img src="assets/profile-banner.svg" width="100%" alt="Khayom Abdurahmonov — VEYROST cinematic engineering interface"/>
 
-<a href="https://github.com/Khayom1"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=17&duration=2400&pause=650&color=55E6D5&center=true&vCenter=true&width=850&lines=Building+Android+AI+Assistants;Engineering+Useful+Developer+Tools;Exploring+AI+Security+%26+Automation;Turning+Ideas+Into+Working+Software" alt="Animated developer identity"/></a>
+<a href="https://github.com/Khayom1"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;weight=700&amp;size=17&amp;duration=2400&amp;pause=650&amp;color=55E6D5&amp;center=true&amp;vCenter=true&amp;width=900&amp;lines=Designing+Intelligent+Android+Systems;Building+AI+Assistants+%26+Developer+Tools;Exploring+Security%2C+Automation+%26+MCP;Engineering+Useful+Technology+From+Tajikistan" alt="Animated engineering statement"/></a>
 
 <p>
-  <a href="https://github.com/Khayom1"><img src="https://img.shields.io/badge/GitHub-Khayom1-111827?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
-  <a href="https://veyrost.is-a.dev/"><img src="https://img.shields.io/badge/VEYROST-Website-0b8278?style=for-the-badge&logo=googlechrome&logoColor=white" alt="VEYROST website"/></a>
-  <a href="https://t.me/PrafesrX"><img src="https://img.shields.io/badge/Telegram-Contact-229ED9?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram"/></a>
-  <a href="mailto:prafessorittiloot@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+  <a href="https://github.com/Khayom1"><img src="https://img.shields.io/badge/GITHUB-KHAYOM1-101a2a?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub"/></a>
+  <a href="https://veyrost.is-a.dev/"><img src="https://img.shields.io/badge/VEYROST-EXPLORE-087f78?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=white" alt="VEYROST"/></a>
+  <a href="https://t.me/PrafesrX"><img src="https://img.shields.io/badge/TELEGRAM-CONTACT-229ED9?style=for-the-badge&amp;logo=telegram&amp;logoColor=white" alt="Telegram"/></a>
+  <a href="mailto:prafessorittiloot@gmail.com"><img src="https://img.shields.io/badge/EMAIL-LET%27S_TALK-D14836?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Email"/></a>
 </p>
 
-**KHAYOM ABDURAHMONOV** · Independent Developer · Dushanbe, Tajikistan 🇹🇯
-
-*AI systems · Android engineering · Developer tools · Security · Automation*
+**KHAYOM ABDURAHMONOV**
+ 
+*Dentistry student · Independent software developer · Tajikistan 🇹🇯*
 
 </div>
 
 ---
 
-## / 01 — Engineering identity
-
-I build software across **Android, AI assistants, developer infrastructure, web applications, and security tooling**. My work ranges from native mobile products and hands-free interfaces to practical utilities and experiments with local AI.
-
-I care about systems that are understandable, testable, privacy-conscious, and useful on real devices. I document project status honestly: prototypes, active development, draft pull requests, and merged work are kept distinct.
-
-**Current engineering interests**
-
-- Native Android applications, on-device AI, voice interfaces, and accessibility-based interaction.
-- Agent architecture, MCP integrations, local tools, permissions, and secure automation.
-- AI skill security, repository analysis, developer productivity, and network diagnostics.
-- Full-stack applications, backend systems, data workflows, and polished mobile-first interfaces.
-
-## / 02 — Project constellation
+## 01 / MISSION CONTROL
 
 <div align="center">
-
-<img src="assets/veyrost-orbit-2026.svg" width="100%" alt="Animated VEYROST project constellation"/>
-
+<img src="assets/mission-control.svg" width="100%" alt="VEYROST mission control — verified GitHub portfolio snapshot"/>
 </div>
 
-## / 03 — Featured projects
+I build across **Android engineering, AI assistants, agent security, developer infrastructure, and digital products**. My work moves between native mobile applications, device-level interaction, local AI experiments, and tools designed to solve practical problems.
 
-<table>
-<tr>
-<td width="50%" valign="top">
+I value engineering that is **testable, privacy-conscious, accessible, and honest about its limits**. A prototype is a prototype. A draft pull request is not a release. A passing CI run is not the same as validation on a real device.
 
-### 🕰️ [Miss Minutes Assistant](https://github.com/Khayom1/Miss-Minutes-Assistant)
+## 02 / PROJECT CONSTELLATION
 
-**Native Android AI assistant · Kotlin**
+<div align="center">
+<img src="assets/veyrost-orbit-2026.svg" width="100%" alt="Animated VEYROST network map of selected engineering projects"/>
+</div>
 
-A personal Android assistant project focused on voice interaction, AI runtimes, local tools, memory, plugins, and safe device workflows.
+## 03 / FEATURED SYSTEMS
 
-- Native Android application and assistant workspace
-- Voice and AI-provider integrations
-- Local tool/plugin architecture and explicit permission boundaries
-- Privacy, conversation storage, and backup work
+### 🕰️ [MISS MINUTES ASSISTANT](https://github.com/Khayom1/Miss-Minutes-Assistant)
 
-<a href="https://github.com/Khayom1/Miss-Minutes-Assistant/pulls">OPEN PULL REQUESTS →</a>
+<sub>ANDROID · KOTLIN · AI RUNTIMES · VOICE · LOCAL TOOLS</sub>
 
-</td>
-<td width="50%" valign="top">
+A native Android assistant project exploring a personal, voice-enabled AI workspace with local tools, agent workflows, memory, plugins, and controlled device interaction.
+
+- Android-native assistant interface and conversation workspace.
+- AI-provider and local-runtime integration experiments.
+- Tool and plugin architecture with explicit user approval for consequential actions.
+- Privacy, encrypted local history, backup, and lifecycle hardening.
+- Active integration and release work: [open pull requests](https://github.com/Khayom1/Miss-Minutes-Assistant/pulls).
+
+**Repository:** [Khayom1/Miss-Minutes-Assistant](https://github.com/Khayom1/Miss-Minutes-Assistant)
+
+---
 
 ### 🇹🇯 [SHAHRVAND](https://github.com/Khayom1/SHAHRVAND)
 
-**Android personal-growth platform · Kotlin · Compose**
+<sub>ANDROID · KOTLIN · JETPACK COMPOSE · SUPABASE</sub>
 
-A Tajikistan-focused platform for daily activities, learning, exercise, personal progress, community challenges, notes, and budgeting.
+A Tajikistan-focused personal-growth and community platform, bringing daily activities, learning, exercise, progress, personal space, and health-related features into one Android experience.
 
-- Android app with a dark Material 3 interface
-- Activity, profile, and progress workflows
-- Supabase-backed services
-- Nutrition and food-preparation improvements are being developed in [PR #14](https://github.com/Khayom1/SHAHRVAND/pull/14)
+- Native Android interface built around Material 3.
+- Daily activities, profile, personal progress, and community challenges.
+- Supabase-backed services and documented data-access boundaries.
+- Nutrition catalog and manual ingredient workflow are under active development in [PR #14](https://github.com/Khayom1/SHAHRVAND/pull/14).
 
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+**Repository:** [Khayom1/SHAHRVAND](https://github.com/Khayom1/SHAHRVAND)
+
+---
 
 ### ✋ [AURA](https://github.com/Khayom1/Aura)
 
-**Hands-free Android control · Kotlin · MediaPipe**
+<sub>ANDROID · KOTLIN · CAMERAX · MEDIAPIPE · ACCESSIBILITY</sub>
 
-A native Android prototype that uses the front camera and hand tracking to control a cursor and selected device actions.
+A hands-free Android control prototype using on-device hand tracking to move a cursor and trigger selected actions after the user explicitly enables the required system access.
 
-- On-device hand tracking
-- Gesture-based pointer and selection
-- Accessibility integration with explicit user activation
-- Camera pipeline and inference optimization
+- Front-camera hand tracking and gesture interpretation.
+- Cursor, selection, drag, and system-navigation experiments.
+- Camera/inference pipeline designed for low-latency mobile operation.
+- Real-device performance and thermal validation remain important.
 
-<a href="https://github.com/Khayom1/Aura/pull/2">MOBILE INFERENCE PR →</a>
+**Repository:** [Khayom1/Aura](https://github.com/Khayom1/Aura) · [Mobile inference PR #2](https://github.com/Khayom1/Aura/pull/2)
 
-</td>
-<td width="50%" valign="top">
+---
 
-### 🛡️ [SkillGuard](https://github.com/Khayom1/SkillGuard)
+### 🛡️ [SKILLGUARD](https://github.com/Khayom1/SkillGuard)
 
-**AI agent skill security scanner · JavaScript**
+<sub>AI SECURITY · JAVASCRIPT · STATIC ANALYSIS</sub>
 
-Audits agent skill bundles for prompt injection, exposed secrets, hidden Unicode, and dangerous execution patterns.
+A security and quality auditing tool for AI-agent skills. It inspects skill instructions and supporting files for suspicious content and risky patterns without executing the inspected scripts.
 
-- Scans without executing the inspected scripts
-- Offline-first checks
-- Explainable findings and CI-oriented workflow
+- Prompt-injection and instruction-risk checks.
+- Exposed-secret and hidden-Unicode detection.
+- Dangerous execution-pattern inspection.
+- Explainable findings and developer-oriented workflow.
 
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+**Repository:** [Khayom1/SkillGuard](https://github.com/Khayom1/SkillGuard)
+
+---
 
 ### 🧰 [VEYROST-DEVKIT](https://github.com/Khayom1/VEYROST-DEVKIT)
 
-**Repository analysis & quality toolkit · JavaScript**
+<sub>DEVELOPER EXPERIENCE · JAVASCRIPT · REPOSITORY ANALYSIS</sub>
 
-A local-first developer toolkit for repository hygiene, security checks, project-health scoring, and automated reporting.
+A local-first developer toolkit for repository inspection, security checks, project-health scoring, and automated quality reporting.
 
-</td>
-<td width="50%" valign="top">
+**Repository:** [Khayom1/VEYROST-DEVKIT](https://github.com/Khayom1/VEYROST-DEVKIT)
 
-### 🎮 [PixelForge](https://github.com/Khayom1/PixelForge)
-
-**AI-assisted 2D game development · Python**
-
-An open-source agent project for autonomous game-development workflows, including coding, asset creation, testing, and repair.
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+---
 
 ### 🧠 [VEYROST](https://github.com/Khayom1/Veyrost)
 
-**Personal AI system · Web · 3D experiments**
+<sub>PERSONAL AI · INTERACTIVE SYSTEMS · WEB · 3D EXPERIMENTS</sub>
 
-The central project space for the VEYROST assistant initiative, interactive interfaces, and engineering experiments.
+The central workspace for the VEYROST initiative: personal-AI architecture, interactive interfaces, spatial-control experiments, and technology prototypes.
 
-<a href="https://github.com/Khayom1/Veyrost/pulls">VIEW ACTIVE WORK →</a>
+**Repository:** [Khayom1/Veyrost](https://github.com/Khayom1/Veyrost) · [Active development](https://github.com/Khayom1/Veyrost/pulls)
 
-</td>
-<td width="50%" valign="top">
+---
+
+### 🎮 [PIXELFORGE](https://github.com/Khayom1/PixelForge)
+
+<sub>AI-ASSISTED GAME DEVELOPMENT · PYTHON</sub>
+
+An open-source project exploring autonomous 2D game-development workflows, including code generation, asset creation, gameplay testing, and repair loops.
+
+**Repository:** [Khayom1/PixelForge](https://github.com/Khayom1/PixelForge)
+
+---
+
+### 🌐 [NETSCOPE](https://github.com/Khayom1/NetScope)
+
+<sub>NETWORK DIAGNOSTICS · PYTHON · PRIVACY</sub>
+
+A network troubleshooting toolkit focused on connectivity checks and readable diagnostic output, with multilingual explanations and no unnecessary telemetry.
+
+**Repository:** [Khayom1/NetScope](https://github.com/Khayom1/NetScope)
+
+---
 
 ### 📻 [WAYLINE RADIO](https://github.com/Khayom1/WAYLINE-RADIO)
 
-**Multi-tenant internet-radio platform · Backend**
+<sub>WEB PLATFORM · MULTI-TENANT ARCHITECTURE · LOGISTICS</sub>
 
-A platform direction for trucking and logistics companies, with company-specific stations and an administrative workflow.
+A multi-tenant internet-radio platform direction for trucking and logistics companies, with company-specific stations and an administrative workflow.
 
-<a href="https://github.com/Khayom1/WAYLINE-RADIO/pull/1">SECURITY & ADMIN PR →</a>
+**Repository:** [Khayom1/WAYLINE-RADIO](https://github.com/Khayom1/WAYLINE-RADIO) · [Hardening and mobile-admin PR #1](https://github.com/Khayom1/WAYLINE-RADIO/pull/1)
 
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+---
 
-### 🌐 [NetScope](https://github.com/Khayom1/NetScope)
+## 04 / OPEN ENGINEERING LOG
 
-**Network diagnostics · Python**
+Selected pull requests currently visible on GitHub. Draft work is deliberately labelled as draft; none of these entries should be read as a shipped release.
 
-A privacy-oriented troubleshooting toolkit for connectivity checks and readable diagnostic reports.
-
-</td>
-<td width="50%" valign="top">
-
-### ✍️ [Textivo](https://github.com/Khayom1/textivo)
-
-**Typography & motion-design studio · JavaScript**
-
-A multilingual typography tool with character-level styling, motion effects, and export workflows.
-
-</td>
-</tr>
-</table>
-
-## / 04 — Pull request activity
-
-I work in public and keep unfinished work clearly marked. These are selected live pull requests; draft work is not represented as merged or released functionality.
-
-| Repository | Pull request | Status |
+| Project | Work in progress | State |
 |---|---|---|
-| Miss Minutes Assistant | [#80 — Verified in-app updates](https://github.com/Khayom1/Miss-Minutes-Assistant/pull/80) | Draft |
-| SHAHRVAND | [#14 — Nutrition catalog & manual ingredients](https://github.com/Khayom1/SHAHRVAND/pull/14) | Open |
-| OpenDroid fork | [#1 — Russian & Tajik language foundations](https://github.com/Khayom1/opendroid/pull/1) | Draft |
-| VEYROST | [#12 — 3D service simulation prototype](https://github.com/Khayom1/Veyrost/pull/12) | Draft |
-| AURA | [#2 — Mobile camera inference optimization](https://github.com/Khayom1/Aura/pull/2) | Open |
-| WAYLINE RADIO | [#1 — Security & mobile admin improvements](https://github.com/Khayom1/WAYLINE-RADIO/pull/1) | Draft |
+| Miss Minutes Assistant | [#80 · Verified in-app updates](https://github.com/Khayom1/Miss-Minutes-Assistant/pull/80) | Draft |
+| SHAHRVAND | [#14 · Nutrition catalog and ingredients](https://github.com/Khayom1/SHAHRVAND/pull/14) | Open |
+| OpenDroid fork | [#1 · Russian and Tajik language foundation](https://github.com/Khayom1/opendroid/pull/1) | Draft |
+| VEYROST | [#12 · 3D service simulation prototype](https://github.com/Khayom1/Veyrost/pull/12) | Draft |
+| AURA | [#2 · Mobile inference optimization](https://github.com/Khayom1/Aura/pull/2) | Open |
+| WAYLINE RADIO | [#1 · Security and mobile-admin improvements](https://github.com/Khayom1/WAYLINE-RADIO/pull/1) | Draft |
 
-**Merged upstream contribution:** [is-a-dev/register #55071 — Add veyrost.is-a.dev](https://github.com/is-a-dev/register/pull/55071).
+<details>
+<summary><strong>Selected merged work and upstream contribution</strong></summary>
 
-[Browse all pull requests by Khayom1 →](https://github.com/pulls?q=is%3Apr+author%3AKhayom1)
+- [Miss Minutes Assistant #82](https://github.com/Khayom1/Miss-Minutes-Assistant/pull/82) — merged test improvement for in-app update controls.
+- [SkillGuard #1](https://github.com/Khayom1/SkillGuard/pull/1) — merged fix for literal block content in Agent Skills frontmatter.
+- [is-a-dev/register #55071](https://github.com/is-a-dev/register/pull/55071) — merged upstream contribution adding the `veyrost.is-a.dev` subdomain.
 
-## / 05 — Repository index
+[Browse all pull requests →](https://github.com/pulls?q=is%3Apr+author%3AKhayom1)
+
+</details>
+
+## 05 / COMPLETE PUBLIC REPOSITORY INDEX
+
+The following index distinguishes independent projects from forks. A fork is an upstream codebase I explore or adapt; it is not presented as software I originally authored.
 
 ### Original projects and experiments
 
-| Area | Repositories |
-|---|---|
-| Android & AI | [Miss Minutes Assistant](https://github.com/Khayom1/Miss-Minutes-Assistant) · [SHAHRVAND](https://github.com/Khayom1/SHAHRVAND) · [AURA](https://github.com/Khayom1/Aura) · [COC-AI-Agent](https://github.com/Khayom1/COC-AI-Agent) |
-| VEYROST ecosystem | [Veyrost](https://github.com/Khayom1/Veyrost) · [VEYROST-DEVKIT](https://github.com/Khayom1/VEYROST-DEVKIT) · [VEYROST-Winter-Live](https://github.com/Khayom1/VEYROST-Winter-Live) · [Scancam](https://github.com/Khayom1/Scancam) |
-| Developer utilities | [SkillGuard](https://github.com/Khayom1/SkillGuard) · [NetScope](https://github.com/Khayom1/NetScope) · [layout-fixer](https://github.com/Khayom1/layout-fixer) · [termux-toolkit](https://github.com/Khayom1/termux-toolkit) |
-| Web & products | [Bozorcha](https://github.com/Khayom1/bozorcha) · [Bozorcha-taj](https://github.com/Khayom1/Bozorcha-taj) · [WAYLINE-RADIO](https://github.com/Khayom1/WAYLINE-RADIO) · [textivo](https://github.com/Khayom1/textivo) |
-| Games & experiments | [Chashma](https://github.com/Khayom1/Chashma) · [PixelForge](https://github.com/Khayom1/PixelForge) · [Testgame](https://github.com/Khayom1/Testgame) · [nektome-tj](https://github.com/Khayom1/nektome-tj) |
+**Android & AI**
 
-### Forks and upstream projects
+[Miss-Minutes-Assistant](https://github.com/Khayom1/Miss-Minutes-Assistant) · [SHAHRVAND](https://github.com/Khayom1/SHAHRVAND) · [Aura](https://github.com/Khayom1/Aura) · [COC-AI-Agent](https://github.com/Khayom1/COC-AI-Agent)
 
-These repositories are forks or upstream projects I explore and may contribute to. They are credited to their original maintainers—not presented as software authored from scratch by me.
+**VEYROST & interactive systems**
+
+[Veyrost](https://github.com/Khayom1/Veyrost) · [VEYROST-DEVKIT](https://github.com/Khayom1/VEYROST-DEVKIT) · [VEYROST-Winter-Live](https://github.com/Khayom1/VEYROST-Winter-Live) · [Scancam](https://github.com/Khayom1/Scancam)
+
+**Developer tools & utilities**
+
+[SkillGuard](https://github.com/Khayom1/SkillGuard) · [NetScope](https://github.com/Khayom1/NetScope) · [layout-fixer](https://github.com/Khayom1/layout-fixer) · [termux-toolkit](https://github.com/Khayom1/termux-toolkit)
+
+**Products, platforms & games**
+
+[bozorcha](https://github.com/Khayom1/bozorcha) · [Bozorcha-taj](https://github.com/Khayom1/Bozorcha-taj) · [WAYLINE-RADIO](https://github.com/Khayom1/WAYLINE-RADIO) · [textivo](https://github.com/Khayom1/textivo) · [Chashma](https://github.com/Khayom1/Chashma) · [PixelForge](https://github.com/Khayom1/PixelForge) · [Testgame](https://github.com/Khayom1/Testgame) · [nektome-tj](https://github.com/Khayom1/nektome-tj)
+
+### Forks and upstream codebases
 
 - [Gimi](https://github.com/Khayom1/Gimi) ← [pony-huang/Gimi](https://github.com/pony-huang/Gimi)
 - [MD3-Agent](https://github.com/Khayom1/MD3-Agent) ← [huecoder/MD3-Agent](https://github.com/huecoder/MD3-Agent)
@@ -213,63 +204,62 @@ These repositories are forks or upstream projects I explore and may contribute t
 - [tokencage](https://github.com/Khayom1/tokencage) ← [draarivpatel-ui/tokencage](https://github.com/draarivpatel-ui/tokencage)
 - [register](https://github.com/Khayom1/register) ← [is-a-dev/register](https://github.com/is-a-dev/register)
 
-[Explore all public repositories →](https://github.com/Khayom1?tab=repositories)
+[Explore all public repositories on GitHub →](https://github.com/Khayom1?tab=repositories)
 
-## / 06 — Technology stack
+## 06 / ENGINEERING TOOLKIT
+
+<div align="center">
+<img src="https://skillicons.dev/icons?i=kotlin,java,python,js,ts,nodejs,html,css,bash,postgres,docker,linux,android,git,github,supabase,sqlite&amp;perline=9" alt="Programming languages and engineering tools"/>
+</div>
+
+**Languages:** Kotlin · Java · Python · JavaScript · TypeScript · Bash · SQL
+
+**Android:** Jetpack Compose · Material 3 · CameraX · Accessibility Services
+
+**Backend & data:** Node.js · REST APIs · PostgreSQL · Supabase
+
+**AI & integration:** LLM experimentation · MCP · local runtimes · agent tools
+
+**Engineering:** Automated tests · CI workflows · static analysis · security checks · Git
+
+## 07 / ENGINEERING PRINCIPLES
+
+- **Evidence over assumptions.** Verify behavior and separate passing tests from production readiness.
+- **Privacy by design.** Minimize unnecessary data collection and external dependencies.
+- **Safe automation.** Use explicit permissions and fail-closed behavior for consequential actions.
+- **Useful before impressive.** Solve concrete problems with maintainable software.
+- **Transparent status.** Document prototypes, limitations, requirements, and unfinished work.
+
+## 08 / GITHUB ACTIVITY
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=kotlin,java,python,js,ts,nodejs,html,css,bash,postgres,docker,linux,android,git,github,supabase,sqlite&perline=9" alt="Technology stack"/>
+<img width="100%" src="https://github-readme-stats.vercel.app/api?username=Khayom1&amp;show_icons=true&amp;hide_border=true&amp;border_radius=12&amp;bg_color=071321&amp;title_color=55E6D5&amp;icon_color=55E6D5&amp;text_color=E5EDF8&amp;ring_color=55E6D5&amp;rank_icon=github" alt="GitHub profile statistics"/>
+
+<img width="100%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Khayom1&amp;layout=compact&amp;hide_border=true&amp;border_radius=12&amp;bg_color=071321&amp;title_color=55E6D5&amp;text_color=E5EDF8&amp;langs_count=10" alt="Most used programming languages"/>
+
+<img width="100%" src="https://streak-stats.demolab.com?user=Khayom1&amp;hide_border=true&amp;background=071321&amp;border=26364A&amp;stroke=26364A&amp;ring=55E6D5&amp;fire=55E6D5&amp;currStreakNum=F4F8FF&amp;currStreakLabel=55E6D5&amp;sideNums=F4F8FF&amp;sideLabels=D7E3F4&amp;dates=9AAAC0" alt="GitHub contribution streak"/>
+
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Khayom1&amp;bg_color=071321&amp;color=E5EDF8&amp;line=55E6D5&amp;point=FFFFFF&amp;area=true&amp;area_color=0B8278&amp;hide_border=true&amp;radius=10&amp;custom_title=Public%20GitHub%20Contribution%20Timeline" alt="GitHub contribution activity timeline"/>
+
+<img src="https://komarev.com/ghpvc/?username=Khayom1&amp;style=for-the-badge&amp;color=0B8278&amp;label=PROFILE+VIEWS" alt="Profile views"/>
 
 </div>
 
-| Domain | Technologies |
-|---|---|
-| Languages | Kotlin, Java, Python, JavaScript, TypeScript, Bash, SQL |
-| Android | Jetpack Compose, Material 3, CameraX, Accessibility Services |
-| Backend & data | Node.js, REST APIs, PostgreSQL, Supabase |
-| AI & integration | LLM experimentation, MCP, local runtimes, agent tools |
-| Web | Responsive UI, PWAs, service workers, offline-first patterns |
-| Engineering | Automated tests, CI, security checks, Git workflows |
+<sub>External statistics services may be delayed, rate-limited, or temporarily unavailable. Their figures can differ from GitHub's own contribution graph.</sub>
 
-## / 07 — Engineering principles
-
-- **Evidence over assumptions:** verify behavior and distinguish passing tests from real-device validation.
-- **Privacy by design:** keep sensitive data local where practical and minimize external dependencies.
-- **Safe automation:** use explicit permissions and fail-closed behavior for consequential actions.
-- **Useful before impressive:** solve real problems with maintainable software.
-- **Transparent status:** make prototypes, requirements, limitations, and unfinished work visible.
-
-## / 08 — GitHub activity
+## 09 / CONNECT
 
 <div align="center">
 
-<img width="100%" src="https://github-readme-stats.vercel.app/api?username=Khayom1&show_icons=true&hide_border=true&border_radius=12&bg_color=0B1220&title_color=55E6D5&icon_color=55E6D5&text_color=E5EDF8&ring_color=55E6D5&rank_icon=github" alt="GitHub account overview"/>
+<a href="https://github.com/Khayom1"><img src="https://img.shields.io/badge/GITHUB-REPOSITORIES-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub"/></a>
+<a href="https://veyrost.is-a.dev/"><img src="https://img.shields.io/badge/VEYROST-OFFICIAL_SITE-087f78?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=white" alt="Website"/></a>
+<a href="https://t.me/PrafesrX"><img src="https://img.shields.io/badge/TELEGRAM-MESSAGE-229ED9?style=for-the-badge&amp;logo=telegram&amp;logoColor=white" alt="Telegram"/></a>
+<a href="https://instagram.com/a_khayom"><img src="https://img.shields.io/badge/INSTAGRAM-FOLLOW-E4405F?style=for-the-badge&amp;logo=instagram&amp;logoColor=white" alt="Instagram"/></a>
+<a href="https://www.youtube.com/@veyrost"><img src="https://img.shields.io/badge/YOUTUBE-WATCH-FF0033?style=for-the-badge&amp;logo=youtube&amp;logoColor=white" alt="YouTube"/></a>
+<a href="mailto:prafessorittiloot@gmail.com"><img src="https://img.shields.io/badge/EMAIL-CONTACT-D14836?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Email"/></a>
 
-<img width="100%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Khayom1&layout=compact&hide_border=true&border_radius=12&bg_color=0B1220&title_color=55E6D5&text_color=E5EDF8&langs_count=10" alt="Most used programming languages"/>
-
-<img width="100%" src="https://streak-stats.demolab.com?user=Khayom1&hide_border=true&background=0B1220&border=26364A&stroke=26364A&ring=55E6D5&fire=55E6D5&currStreakNum=F4F8FF&currStreakLabel=55E6D5&sideNums=F4F8FF&sideLabels=D7E3F4&dates=9AAAC0" alt="GitHub contribution streak"/>
-
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Khayom1&bg_color=0B1220&color=E5EDF8&line=55E6D5&point=FFFFFF&area=true&area_color=0B8278&hide_border=true&radius=10&custom_title=Public%20GitHub%20Contribution%20Timeline" alt="GitHub contribution activity"/>
-
-<img src="https://komarev.com/ghpvc/?username=Khayom1&style=for-the-badge&color=0B8278&label=PROFILE+VIEWS" alt="GitHub profile views"/>
-
-</div>
-
-<sub>Statistics and activity graphs are supplied by external services and may be delayed, rate-limited, or temporarily unavailable.</sub>
-
-## / 09 — Connect
-
-<div align="center">
-
-<a href="https://github.com/Khayom1"><img src="https://img.shields.io/badge/GitHub-Projects-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
-<a href="https://veyrost.is-a.dev/"><img src="https://img.shields.io/badge/Website-VEYROST-0b8278?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website"/></a>
-<a href="https://t.me/PrafesrX"><img src="https://img.shields.io/badge/Telegram-Message-229ED9?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram"/></a>
-<a href="https://instagram.com/a_khayom"><img src="https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/></a>
-<a href="https://www.youtube.com/@veyrost"><img src="https://img.shields.io/badge/YouTube-Watch-FF0033?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"/></a>
-<a href="mailto:prafessorittiloot@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-
-**Build deliberately. Learn continuously. Ship useful things.**
+**BUILD WITH INTENT. ENGINEER WITH EVIDENCE.**
 
 <sub>© Khayom Abdurahmonov · VEYROST · Tajikistan</sub>
 
