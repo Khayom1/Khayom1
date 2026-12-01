@@ -34,7 +34,7 @@ I value engineering that is **testable, privacy-conscious, accessible, and hones
 ## 02 / PROJECT CONSTELLATION
 
 <div align="center">
-<img src="assets/veyrost-command-atlas-2026.svg" width="100%" alt="Cinematic animated VEYROST command atlas with holographic globe, project systems and telemetry"/>
+<img src="assets/veyrost-tajikistan-wave-constellation.svg" width="100%" alt="Rotating planet with Tajikistan as the signal origin and animated waves spreading across the globe into the project constellation"/>
 </div>
 
 ## 03 / FEATURED SYSTEMS
