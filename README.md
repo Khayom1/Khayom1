@@ -1,6 +1,24 @@
 <div align="center">
 
-<img src="assets/profile-banner.svg" width="100%" alt="Khayom Abdurahmonov — VEYROST cinematic engineering interface"/>
+<table width="100%">
+<tr>
+<td width="62%" valign="middle" align="left">
+
+<p><sub><b>VEYROST / ENGINEERING DIVISION</b> · <b>INDEPENDENT BUILDER</b></sub></p>
+<h1>KHAYOM</h1>
+<p><b>A B D U R A H M O N O V</b></p>
+<p><b>AI SYSTEMS / ANDROID / SECURITY</b></p>
+<p>Building software that solves real problems.</p>
+<p><sub>DUSHANBE, TAJIKISTAN 🇹🇯 · VEYROST TECHNOLOGY</sub></p>
+<p><sub>DESIGN&nbsp; › &nbsp;ENGINEER&nbsp; › &nbsp;VALIDATE&nbsp; › &nbsp;SHIP</sub></p>
+
+</td>
+<td width="38%" align="center" valign="middle">
+<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/The_Blue_Marble_%28remastered%29.jpg/500px-The_Blue_Marble_%28remastered%29.jpg" width="100%" alt="The Blue Marble — real photograph of Earth taken by the Apollo 17 crew and catalogued by NASA"/>
+<sub>NASA / APOLLO 17 · THE BLUE MARBLE · 1972</sub>
+</td>
+</tr>
+</table>
 
 <a href="https://github.com/Khayom1"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;weight=700&amp;size=17&amp;duration=2400&amp;pause=650&amp;color=55E6D5&amp;center=true&amp;vCenter=true&amp;width=900&amp;lines=Designing+Intelligent+Android+Systems;Building+AI+Assistants+%26+Developer+Tools;Exploring+Security%2C+Automation+%26+MCP;Engineering+Useful+Technology+From+Tajikistan" alt="Animated engineering statement"/></a>
 
@@ -12,11 +30,10 @@
 </p>
 
 **KHAYOM ABDURAHMONOV**
- 
+
 *Dentistry student · Independent software developer · Tajikistan 🇹🇯*
 
 </div>
-
 ---
 
 ## 01 / MISSION CONTROL
