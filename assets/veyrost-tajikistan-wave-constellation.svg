@@ -1,0 +1,191 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1080" viewBox="0 0 1800 1080" role="img" aria-labelledby="title desc">
+<title id="title">VEYROST — Tajikistan Signal / Global Project Constellation</title>
+<desc id="desc">A new animated orbital globe, visibly rotating, with Tajikistan as the signal origin. The outline of Tajikistan is drawn by energy waves, concentric wavefronts spread from the country across the globe, and project constellations orbit outside the planet. This is a symbolic visualization, not a geographic data map.</desc>
+<defs>
+  <linearGradient id="void" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#020711"/><stop offset=".52" stop-color="#071c2c"/><stop offset="1" stop-color="#020813"/></linearGradient>
+  <radialGradient id="ocean" cx=".38" cy=".32" r=".8"><stop stop-color="#17617b"/><stop offset=".42" stop-color="#0b3854"/><stop offset=".78" stop-color="#071b35"/><stop offset="1" stop-color="#020918"/></radialGradient>
+  <linearGradient id="land" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#75e8d4"/><stop offset=".55" stop-color="#287f91"/><stop offset="1" stop-color="#123d62"/></linearGradient>
+  <linearGradient id="tajik" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff5bd"/><stop offset=".35" stop-color="#ffc65e"/><stop offset="1" stop-color="#ff6e8a"/></linearGradient>
+  <linearGradient id="wave" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#47f5e4" stop-opacity="0"/><stop offset=".5" stop-color="#7fffee" stop-opacity=".95"/><stop offset="1" stop-color="#47b9ff" stop-opacity="0"/></linearGradient>
+  <radialGradient id="atmos"><stop stop-color="#32f2df" stop-opacity=".15"/><stop offset=".68" stop-color="#238bff" stop-opacity=".08"/><stop offset="1" stop-color="#020817" stop-opacity="0"/></radialGradient>
+  <pattern id="stars" width="140" height="140" patternUnits="userSpaceOnUse"><circle cx="14" cy="21" r="1.2" fill="#b8f9f2" opacity=".55"/><circle cx="81" cy="77" r=".9" fill="#8ecaff" opacity=".5"/><circle cx="122" cy="33" r="1.4" fill="#c7fff8" opacity=".45"/><circle cx="48" cy="121" r=".8" fill="#a5d8ff" opacity=".5"/></pattern>
+  <pattern id="surfaceGrid" width="42" height="42" patternUnits="userSpaceOnUse"><path d="M42 0H0V42" fill="none" stroke="#8ef8ee" stroke-opacity=".12"/><circle cx="0" cy="0" r="1.2" fill="#bafff8" fill-opacity=".35"/></pattern>
+  <filter id="glow" x="-150%" y="-150%" width="400%" height="400%"><feGaussianBlur stdDeviation="6" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  <filter id="blur" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="25"/></filter>
+  <clipPath id="planetClip"><circle cx="900" cy="510" r="310"/></clipPath>
+  <clipPath id="mapClip"><ellipse cx="900" cy="510" rx="310" ry="310"/></clipPath>
+</defs>
+
+<!-- Deep-space stage -->
+<rect width="1800" height="1080" rx="24" fill="url(#void)"/>
+<rect width="1800" height="1080" fill="url(#stars)"/>
+<path d="M55 90H1745M55 990H1745" stroke="#3a7287" stroke-opacity=".45"/>
+<path d="M55 90H260L285 115M1745 90H1540L1515 115M55 990H260L285 965M1745 990H1540L1515 965" fill="none" stroke="#54e9dc" stroke-opacity=".75" stroke-width="2"/>
+<g font-family="Consolas, 'Courier New', monospace">
+  <text x="78" y="55" fill="#66f1e2" font-size="15" letter-spacing="4" font-weight="700">VEYROST / SIGNAL ORIGIN</text>
+  <text x="1720" y="55" fill="#769db2" font-size="11" letter-spacing="2" text-anchor="end">TAJIKISTAN → GLOBAL NETWORK</text>
+  <text x="78" y="145" fill="#e9fbff" font-size="30" font-weight="700" letter-spacing="2">ONE POINT. A PLANET IN MOTION.</text>
+  <text x="78" y="175" fill="#82a9bd" font-size="12" letter-spacing="2.2">THE PROJECT CONSTELLATION BEGINS IN TAJIKISTAN</text>
+</g>
+
+<!-- Atmosphere and rotating planet -->
+<circle cx="900" cy="510" r="390" fill="url(#atmos)" filter="url(#blur)"/>
+<circle cx="900" cy="510" r="328" fill="none" stroke="#4df2e2" stroke-opacity=".35" stroke-width="1.4"/>
+<circle cx="900" cy="510" r="319" fill="none" stroke="#5faaff" stroke-opacity=".35" stroke-width="1" stroke-dasharray="2 10">
+  <animateTransform attributeName="transform" type="rotate" from="0 900 510" to="360 900 510" dur="65s" repeatCount="indefinite"/>
+</circle>
+<circle cx="900" cy="510" r="310" fill="url(#ocean)" stroke="#91fff2" stroke-opacity=".82" stroke-width="2.4" filter="url(#glow)"/>
+<g clip-path="url(#planetClip)">
+  <rect x="590" y="200" width="620" height="620" fill="url(#ocean)"/>
+  <g id="rotating-world">
+    <animateTransform attributeName="transform" type="rotate" from="-12 900 510" to="348 900 510" dur="48s" repeatCount="indefinite"/>
+    <!-- continent silhouettes: abstract stylized geography -->
+    <g fill="url(#land)" stroke="#9affed" stroke-opacity=".38" stroke-width="1.3">
+      <!-- Africa / Europe -->
+      <path d="M755 255L798 238 832 251 849 278 878 285 895 312 879 334 858 341 849 367 825 381 818 414 791 424 774 404 753 398 740 367 718 352 725 319 744 300Z"/>
+      <path d="M819 431L850 411 882 423 899 448 890 480 871 503 858 540 838 563 817 548 807 516 788 488 797 459Z"/>
+      <!-- Asia -->
+      <path d="M890 260L927 236 973 242 1003 260 1048 255 1091 274 1125 267 1165 292 1192 321 1180 350 1153 366 1124 354 1100 374 1064 366 1038 389 1007 378 979 399 949 380 925 391 899 370 879 340 891 309Z"/>
+      <!-- South Asia -->
+      <path d="M1005 397L1038 389 1064 407 1071 434 1091 455 1080 480 1058 489 1045 465 1022 449 1007 425Z"/>
+      <!-- East Asia -->
+      <path d="M1103 397L1137 384 1170 399 1191 424 1177 449 1148 454 1129 438 1105 438 1087 420Z"/>
+      <!-- North America -->
+      <path d="M620 282L657 248 704 253 736 275 749 310 729 334 707 346 696 376 666 384 642 362 617 352 601 320Z"/>
+      <!-- South America -->
+      <path d="M697 420L728 410 749 432 746 467 764 495 750 528 741 567 719 607 699 586 693 548 676 514 682 480 663 450Z"/>
+      <!-- Australia -->
+      <path d="M1101 557L1136 543 1171 559 1180 585 1159 607 1126 611 1099 589Z"/>
+      <!-- Greenland -->
+      <path d="M746 213L773 195 800 209 797 236 771 249 750 237Z"/>
+    </g>
+    <!-- Moving meridians and latitude lines -->
+    <g fill="none" stroke="#b6fff5" stroke-opacity=".27" stroke-width="1.1">
+      <ellipse cx="900" cy="510" rx="300" ry="92"/>
+      <ellipse cx="900" cy="510" rx="300" ry="178"/>
+      <ellipse cx="900" cy="510" rx="95" ry="306"/>
+      <ellipse cx="900" cy="510" rx="190" ry="306"/>
+      <path d="M590 510H1210M900 200V820M615 385Q900 470 1185 385M615 635Q900 550 1185 635"/>
+    </g>
+    <rect x="590" y="200" width="620" height="620" fill="url(#surfaceGrid)" opacity=".48"/>
+    <!-- Tajikistan outline appears as a drawn energy contour -->
+    <g transform="translate(940 424)">
+      <path d="M-28 -10L-11 -22 7 -18 19 -28 34 -14 28 2 39 14 21 22 8 35 -8 28 -22 34 -35 17 -31 2Z"
+        fill="url(#tajik)" fill-opacity=".26" stroke="#ffe5a0" stroke-width="3.2" stroke-linejoin="round"
+        stroke-dasharray="210" stroke-dashoffset="210" filter="url(#glow)">
+        <animate attributeName="stroke-dashoffset" values="210;0;0" keyTimes="0;.45;1" dur="4.8s" repeatCount="indefinite"/>
+        <animate attributeName="fill-opacity" values="0;.45;.28;.45" dur="4.8s" repeatCount="indefinite"/>
+      </path>
+      <path d="M-28 -10L-11 -22 7 -18 19 -28 34 -14 28 2 39 14 21 22 8 35 -8 28 -22 34 -35 17 -31 2Z"
+        fill="none" stroke="#fff4c5" stroke-width="1.1" stroke-dasharray="3 5" opacity=".9"/>
+    </g>
+    <!-- Origin beacon -->
+    <g transform="translate(940 424)">
+      <circle r="8" fill="#fff9d4" filter="url(#glow)"/>
+      <circle r="18" fill="none" stroke="#ffe49a" stroke-width="2"><animate attributeName="r" values="10;30;10" dur="2.8s" repeatCount="indefinite"/><animate attributeName="opacity" values=".9;0;.9" dur="2.8s" repeatCount="indefinite"/></circle>
+      <circle r="31" fill="none" stroke="#ffe49a" stroke-opacity=".55" stroke-dasharray="2 6"><animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="8s" repeatCount="indefinite"/></circle>
+    </g>
+    <!-- Waves emitted from Tajikistan, expanding over the globe -->
+    <g transform="translate(940 424)" fill="none" stroke-linecap="round">
+      <circle r="24" stroke="#fff0b5" stroke-width="3" opacity=".9"><animate attributeName="r" values="18;330" dur="5.6s" repeatCount="indefinite"/><animate attributeName="opacity" values=".95;.0" dur="5.6s" repeatCount="indefinite"/></circle>
+      <circle r="24" stroke="#61fff0" stroke-width="2.5" opacity=".8"><animate attributeName="r" values="18;330" begin="1.35s" dur="5.6s" repeatCount="indefinite"/><animate attributeName="opacity" values=".9;0" begin="1.35s" dur="5.6s" repeatCount="indefinite"/></circle>
+      <circle r="24" stroke="#6dbbff" stroke-width="2" opacity=".8"><animate attributeName="r" values="18;330" begin="2.7s" dur="5.6s" repeatCount="indefinite"/><animate attributeName="opacity" values=".85;0" begin="2.7s" dur="5.6s" repeatCount="indefinite"/></circle>
+      <circle r="24" stroke="#b59aff" stroke-width="1.8" opacity=".7"><animate attributeName="r" values="18;330" begin="4.05s" dur="5.6s" repeatCount="indefinite"/><animate attributeName="opacity" values=".8;0" begin="4.05s" dur="5.6s" repeatCount="indefinite"/></circle>
+    </g>
+  </g>
+  <!-- Globe sheen and terminator -->
+  <ellipse cx="805" cy="380" rx="115" ry="72" fill="#b8fff5" opacity=".06" filter="url(#blur)"/>
+  <path d="M900 200A310 310 0 0 1 900 820" fill="none" stroke="#74caff" stroke-opacity=".26" stroke-width="5"/>
+</g>
+
+<!-- Outside orbital project connections -->
+<g fill="none" stroke="#58e9dd" stroke-opacity=".48" stroke-width="1.5">
+  <path d="M940 424L370 270M940 424L710 195M940 424L1090 190M940 424L1435 280M940 424L360 755M940 424L650 880M940 424L1150 890M940 424L1450 735"/>
+  <path d="M370 270L710 195L1090 190L1435 280M360 755L650 880L1150 890L1450 735" stroke-dasharray="3 9" opacity=".6"/>
+</g>
+<g fill="#bffff6" filter="url(#glow)">
+  <circle r="4"><animateMotion dur="5s" repeatCount="indefinite" path="M940 424L370 270"/></circle>
+  <circle r="4"><animateMotion dur="5.5s" repeatCount="indefinite" path="M940 424L710 195"/></circle>
+  <circle r="4"><animateMotion dur="5.2s" repeatCount="indefinite" path="M940 424L1090 190"/></circle>
+  <circle r="4"><animateMotion dur="5.7s" repeatCount="indefinite" path="M940 424L1435 280"/></circle>
+  <circle r="4"><animateMotion dur="5.4s" repeatCount="indefinite" path="M940 424L360 755"/></circle>
+  <circle r="4"><animateMotion dur="5.9s" repeatCount="indefinite" path="M940 424L650 880"/></circle>
+  <circle r="4"><animateMotion dur="5.1s" repeatCount="indefinite" path="M940 424L1150 890"/></circle>
+  <circle r="4"><animateMotion dur="5.6s" repeatCount="indefinite" path="M940 424L1450 735"/></circle>
+</g>
+
+<!-- Project constellation cards -->
+<g font-family="Segoe UI, Arial, sans-serif">
+  <g transform="translate(170 218)">
+    <rect width="250" height="94" rx="12" fill="#081c2c" stroke="#4be8d9" stroke-width="1.5"/>
+    <circle cx="24" cy="26" r="6" fill="#4be8d9" filter="url(#glow)"/>
+    <text x="43" y="31" fill="#edfffd" font-size="16" font-weight="800">MISS MINUTES</text>
+    <text x="18" y="57" fill="#8bb6c6" font-size="10" letter-spacing="1.2">ANDROID AI / VOICE / AGENTS</text>
+    <text x="18" y="77" fill="#55e9db" font-family="Consolas,monospace" font-size="9">PERSONAL ASSISTANT SYSTEM</text>
+  </g>
+  <g transform="translate(585 150)">
+    <rect width="250" height="94" rx="12" fill="#081c2c" stroke="#4be8d9" stroke-width="1.5"/>
+    <circle cx="24" cy="26" r="6" fill="#4be8d9" filter="url(#glow)"/>
+    <text x="43" y="31" fill="#edfffd" font-size="16" font-weight="800">SHAHRVAND</text>
+    <text x="18" y="57" fill="#8bb6c6" font-size="10" letter-spacing="1.2">TAJIK COMMUNITY PLATFORM</text>
+    <text x="18" y="77" fill="#55e9db" font-family="Consolas,monospace" font-size="9">HEALTH / ACTIVITY / DAILY LIFE</text>
+  </g>
+  <g transform="translate(965 145)">
+    <rect width="250" height="94" rx="12" fill="#081c2c" stroke="#74b7ff" stroke-width="1.5"/>
+    <circle cx="24" cy="26" r="6" fill="#74b7ff" filter="url(#glow)"/>
+    <text x="43" y="31" fill="#f1f8ff" font-size="16" font-weight="800">AURA</text>
+    <text x="18" y="57" fill="#8bb6c6" font-size="10" letter-spacing="1.2">HANDS-FREE ANDROID</text>
+    <text x="18" y="77" fill="#82bdff" font-family="Consolas,monospace" font-size="9">VISION / GESTURE / CONTROL</text>
+  </g>
+  <g transform="translate(1310 230)">
+    <rect width="300" height="94" rx="12" fill="#081c2c" stroke="#b59aff" stroke-width="1.5"/>
+    <circle cx="24" cy="26" r="6" fill="#b59aff" filter="url(#glow)"/>
+    <text x="43" y="31" fill="#f6f1ff" font-size="16" font-weight="800">PIXELFORGE</text>
+    <text x="18" y="57" fill="#a59dc4" font-size="10" letter-spacing="1.2">AI GAME DEVELOPMENT</text>
+    <text x="18" y="77" fill="#b7a2ff" font-family="Consolas,monospace" font-size="9">CREATE / TEST / REPAIR</text>
+  </g>
+  <g transform="translate(145 710)">
+    <rect width="250" height="94" rx="12" fill="#081c2c" stroke="#f0c078" stroke-width="1.5"/>
+    <circle cx="24" cy="26" r="6" fill="#f0c078" filter="url(#glow)"/>
+    <text x="43" y="31" fill="#fff8ed" font-size="16" font-weight="800">SKILLGUARD</text>
+    <text x="18" y="57" fill="#b5a68d" font-size="10" letter-spacing="1.2">AI SECURITY SCANNER</text>
+    <text x="18" y="77" fill="#f0c078" font-family="Consolas,monospace" font-size="9">AUDIT / DETECT / PROTECT</text>
+  </g>
+  <g transform="translate(520 845)">
+    <rect width="250" height="94" rx="12" fill="#081c2c" stroke="#74b7ff" stroke-width="1.5"/>
+    <circle cx="24" cy="26" r="6" fill="#74b7ff" filter="url(#glow)"/>
+    <text x="43" y="31" fill="#f1f8ff" font-size="16" font-weight="800">NETSCOPE</text>
+    <text x="18" y="57" fill="#8bb6c6" font-size="10" letter-spacing="1.2">NETWORK DIAGNOSTICS</text>
+    <text x="18" y="77" fill="#82bdff" font-family="Consolas,monospace" font-size="9">SCAN / TRACE / ANALYZE</text>
+  </g>
+  <g transform="translate(1030 855)">
+    <rect width="270" height="94" rx="12" fill="#081c2c" stroke="#74b7ff" stroke-width="1.5"/>
+    <circle cx="24" cy="26" r="6" fill="#74b7ff" filter="url(#glow)"/>
+    <text x="43" y="31" fill="#f1f8ff" font-size="16" font-weight="800">WAYLINE RADIO</text>
+    <text x="18" y="57" fill="#8bb6c6" font-size="10" letter-spacing="1.2">MULTI-TENANT PLATFORM</text>
+    <text x="18" y="77" fill="#82bdff" font-family="Consolas,monospace" font-size="9">STREAM / ORGANIZE / SERVE</text>
+  </g>
+  <g transform="translate(1410 680)">
+    <rect width="260" height="94" rx="12" fill="#081c2c" stroke="#b59aff" stroke-width="1.5"/>
+    <circle cx="24" cy="26" r="6" fill="#b59aff" filter="url(#glow)"/>
+    <text x="43" y="31" fill="#f6f1ff" font-size="16" font-weight="800">TEXTIVO</text>
+    <text x="18" y="57" fill="#a59dc4" font-size="10" letter-spacing="1.2">TYPOGRAPHY / MOTION</text>
+    <text x="18" y="77" fill="#b7a2ff" font-family="Consolas,monospace" font-size="9">TYPE / DESIGN / ANIMATE</text>
+  </g>
+</g>
+
+<!-- Tajikistan callout -->
+<g font-family="Consolas, 'Courier New', monospace">
+  <path d="M980 400L1090 340H1240" fill="none" stroke="#ffd889" stroke-width="1.8" stroke-dasharray="4 5"/>
+  <circle cx="980" cy="400" r="4" fill="#fff2c2" filter="url(#glow)"/>
+  <rect x="1095" y="300" width="240" height="74" rx="10" fill="#211b20" stroke="#f2c16f" stroke-opacity=".8"/>
+  <text x="1114" y="328" fill="#ffe5a8" font-size="15" font-weight="700" letter-spacing="1.5">TAJIKISTAN</text>
+  <text x="1114" y="350" fill="#d0ad79" font-size="10" letter-spacing="1.3">SIGNAL ORIGIN / CENTRAL ASIA</text>
+</g>
+
+<!-- Footer -->
+<g font-family="Consolas, 'Courier New', monospace">
+  <text x="78" y="1030" fill="#65eee1" font-size="11" letter-spacing="2">FROM THE PAMIRS TO THE PLANET</text>
+  <text x="1720" y="1030" fill="#7d9fb3" font-size="10" letter-spacing="1.4" text-anchor="end">ROTATING WORLD / EXPANDING SIGNAL / CONNECTED BUILDS</text>
+</g>
+</svg>
