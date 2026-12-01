@@ -25,6 +25,8 @@
 <img src="assets/mission-control.svg" width="100%" alt="VEYROST mission control — verified GitHub portfolio snapshot"/>
 </div>
 
+**Verified GitHub snapshot:** 29 repositories owned by this account — 28 public and 1 private. The count includes this profile repository.
+
 I build across **Android engineering, AI assistants, agent security, developer infrastructure, and digital products**. My work moves between native mobile applications, device-level interaction, local AI experiments, and tools designed to solve practical problems.
 
 I value engineering that is **testable, privacy-conscious, accessible, and honest about its limits**. A prototype is a prototype. A draft pull request is not a release. A passing CI run is not the same as validation on a real device.
@@ -152,14 +154,12 @@ A multi-tenant internet-radio platform direction for trucking and logistics comp
 
 Selected pull requests currently visible on GitHub. Draft work is deliberately labelled as draft; none of these entries should be read as a shipped release.
 
-| Project | Work in progress | State |
-|---|---|---|
-| Miss Minutes Assistant | [#80 · Verified in-app updates](https://github.com/Khayom1/Miss-Minutes-Assistant/pull/80) | Draft |
-| SHAHRVAND | [#14 · Nutrition catalog and ingredients](https://github.com/Khayom1/SHAHRVAND/pull/14) | Open |
-| OpenDroid fork | [#1 · Russian and Tajik language foundation](https://github.com/Khayom1/opendroid/pull/1) | Draft |
-| VEYROST | [#12 · 3D service simulation prototype](https://github.com/Khayom1/Veyrost/pull/12) | Draft |
-| AURA | [#2 · Mobile inference optimization](https://github.com/Khayom1/Aura/pull/2) | Open |
-| WAYLINE RADIO | [#1 · Security and mobile-admin improvements](https://github.com/Khayom1/WAYLINE-RADIO/pull/1) | Draft |
+- **MISS MINUTES ASSISTANT** — [#80 · Verified in-app updates](https://github.com/Khayom1/Miss-Minutes-Assistant/pull/80) · <img src="https://img.shields.io/badge/STATUS-DRAFT-d97706?style=flat-square" alt="Draft"/>
+- **SHAHRVAND** — [#14 · Nutrition catalog and ingredients](https://github.com/Khayom1/SHAHRVAND/pull/14) · <img src="https://img.shields.io/badge/STATUS-OPEN-238636?style=flat-square" alt="Open"/>
+- **OPENDROID FORK** — [#1 · Russian and Tajik language foundation](https://github.com/Khayom1/opendroid/pull/1) · <img src="https://img.shields.io/badge/STATUS-DRAFT-d97706?style=flat-square" alt="Draft"/>
+- **VEYROST** — [#12 · 3D service simulation prototype](https://github.com/Khayom1/Veyrost/pull/12) · <img src="https://img.shields.io/badge/STATUS-DRAFT-d97706?style=flat-square" alt="Draft"/>
+- **AURA** — [#2 · Mobile inference optimization](https://github.com/Khayom1/Aura/pull/2) · <img src="https://img.shields.io/badge/STATUS-OPEN-238636?style=flat-square" alt="Open"/>
+- **WAYLINE RADIO** — [#1 · Security and mobile-admin improvements](https://github.com/Khayom1/WAYLINE-RADIO/pull/1) · <img src="https://img.shields.io/badge/STATUS-DRAFT-d97706?style=flat-square" alt="Draft"/>
 
 <details>
 <summary><strong>Selected merged work and upstream contribution</strong></summary>
