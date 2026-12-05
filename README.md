@@ -33,7 +33,9 @@
 
 **KHAYOM ABDURAHMONOV**
 
-*Dentistry student · Independent software developer · Tajikistan 🇹🇯*
+*Founder of VEYROST · Independent software developer · Dentistry student · Tajikistan 🇹🇯*
+
+[Official founder profile / EN](https://veyrost.is-a.dev/person.html) · [Тоҷикӣ](https://veyrost.is-a.dev/person-tg.html) · [Русский](https://veyrost.is-a.dev/person-ru.html)
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0b8278,50:55e6d5,100:0b8278&height=3&section=footer" width="100%" alt="Teal animated divider"/>
 
