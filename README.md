@@ -287,3 +287,10 @@ The following index distinguishes independent projects from forks. A fork is an 
 <sub>© Khayom Abdurahmonov · VEYROST · Tajikistan</sub>
 
 </div>
+
+
+## Media and project profiles
+
+- [Media & Press Center](https://veyrost.is-a.dev/press.html)
+- [SHAHRVAND](https://veyrost.is-a.dev/project-shahrvand.html)
+- [Project portfolio](https://veyrost.is-a.dev/portfolio.html)
