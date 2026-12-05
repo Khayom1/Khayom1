@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://khayom1.github.io/Khayom1/sitemap.xml
