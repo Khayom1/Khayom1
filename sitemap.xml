@@ -1,2 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml"><url><loc>https://khayom1.github.io/Khayom1/</loc><xhtml:link rel="alternate" hreflang="en" href="https://khayom1.github.io/Khayom1/"/><xhtml:link rel="alternate" hreflang="tg" href="https://khayom1.github.io/Khayom1/tg.html"/><xhtml:link rel="alternate" hreflang="ru" href="https://khayom1.github.io/Khayom1/ru.html"/><xhtml:link rel="alternate" hreflang="x-default" href="https://khayom1.github.io/Khayom1/"/></url><url><loc>https://khayom1.github.io/Khayom1/tg.html</loc><xhtml:link rel="alternate" hreflang="en" href="https://khayom1.github.io/Khayom1/"/><xhtml:link rel="alternate" hreflang="tg" href="https://khayom1.github.io/Khayom1/tg.html"/><xhtml:link rel="alternate" hreflang="ru" href="https://khayom1.github.io/Khayom1/ru.html"/><xhtml:link rel="alternate" hreflang="x-default" href="https://khayom1.github.io/Khayom1/"/></url><url><loc>https://khayom1.github.io/Khayom1/ru.html</loc><xhtml:link rel="alternate" hreflang="en" href="https://khayom1.github.io/Khayom1/"/><xhtml:link rel="alternate" hreflang="tg" href="https://khayom1.github.io/Khayom1/tg.html"/><xhtml:link rel="alternate" hreflang="ru" href="https://khayom1.github.io/Khayom1/ru.html"/><xhtml:link rel="alternate" hreflang="x-default" href="https://khayom1.github.io/Khayom1/"/></url></urlset>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url>
+    <loc>https://khayom1.github.io/Khayom1/</loc>
+  </url>
+  <url>
+    <loc>https://khayom1.github.io/Khayom1/tg.html</loc>
+  </url>
+  <url>
+    <loc>https://khayom1.github.io/Khayom1/ru.html</loc>
+  </url>
+</urlset>
