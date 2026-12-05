@@ -294,3 +294,6 @@ The following index distinguishes independent projects from forks. A fork is an 
 - [Media & Press Center](https://veyrost.is-a.dev/press.html)
 - [SHAHRVAND](https://veyrost.is-a.dev/project-shahrvand.html)
 - [Project portfolio](https://veyrost.is-a.dev/portfolio.html)
+
+
+**Personal website:** [English](https://khayom1.github.io/Khayom1/) · [Тоҷикӣ](https://khayom1.github.io/Khayom1/tg.html) · [Русский](https://khayom1.github.io/Khayom1/ru.html)
