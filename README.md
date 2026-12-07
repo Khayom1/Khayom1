@@ -26,7 +26,7 @@
 
 <p>
   <a href="https://github.com/Khayom1"><img src="https://img.shields.io/badge/GITHUB-KHAYOM1-101a2a?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub"/></a>
-  <a href="https://veyrost.is-a.dev/"><img src="https://img.shields.io/badge/VEYROST-EXPLORE-087f78?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=white" alt="VEYROST"/></a>
+  <a href="https://veyrost.com/"><img src="https://img.shields.io/badge/VEYROST-EXPLORE-087f78?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=white" alt="VEYROST"/></a>
   <a href="https://t.me/PrafesrX"><img src="https://img.shields.io/badge/TELEGRAM-CONTACT-229ED9?style=for-the-badge&amp;logo=telegram&amp;logoColor=white" alt="Telegram"/></a>
   <a href="mailto:prafessorittiloot@gmail.com"><img src="https://img.shields.io/badge/EMAIL-LET%27S_TALK-D14836?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Email"/></a>
 </p>
@@ -35,7 +35,7 @@
 
 *Founder of VEYROST · Independent software developer · Dentistry student · Tajikistan 🇹🇯*
 
-[Official founder profile / EN](https://veyrost.is-a.dev/person.html) · [Тоҷикӣ](https://veyrost.is-a.dev/person-tg.html) · [Русский](https://veyrost.is-a.dev/person-ru.html)
+[Official founder profile / EN](https://veyrost.com/person) · [Тоҷикӣ](https://veyrost.com/person-tg) · [Русский](https://veyrost.com/person-ru)
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0b8278,50:55e6d5,100:0b8278&height=3&section=footer" width="100%" alt="Teal animated divider"/>
 
@@ -133,13 +133,13 @@ A local-first developer toolkit for repository inspection, security checks, proj
 
 ---
 
-### 🧠 [VEYROST](https://github.com/Khayom1/Veyrost)
+### 🧠 [VEYROST](https://veyrost.com/)
 
 <sub>PERSONAL AI · INTERACTIVE SYSTEMS · WEB · 3D EXPERIMENTS</sub>
 
-The central workspace for the VEYROST initiative: personal-AI architecture, interactive interfaces, spatial-control experiments, and technology prototypes.
+An independent software studio for websites, small apps, Telegram bots, scripts and automation. Larger projects start with a working MVP.
 
-**Repository:** [Khayom1/Veyrost](https://github.com/Khayom1/Veyrost) · [Active development](https://github.com/Khayom1/Veyrost/pulls)
+**Official site:** [veyrost.com](https://veyrost.com/) · [News and updates](https://veyrost.com/company)
 
 ---
 
@@ -180,7 +180,7 @@ Selected pull requests currently visible on GitHub. Draft work is deliberately l
 - **MISS MINUTES ASSISTANT** — [#80 · Verified in-app updates](https://github.com/Khayom1/Miss-Minutes-Assistant/pull/80) · <img src="https://img.shields.io/badge/STATUS-DRAFT-d97706?style=flat-square" alt="Draft"/>
 - **SHAHRVAND** — [#14 · Nutrition catalog and ingredients](https://github.com/Khayom1/SHAHRVAND/pull/14) · <img src="https://img.shields.io/badge/STATUS-OPEN-238636?style=flat-square" alt="Open"/>
 - **OPENDROID FORK** — [#1 · Russian and Tajik language foundation](https://github.com/Khayom1/opendroid/pull/1) · <img src="https://img.shields.io/badge/STATUS-DRAFT-d97706?style=flat-square" alt="Draft"/>
-- **VEYROST** — [#12 · 3D service simulation prototype](https://github.com/Khayom1/Veyrost/pull/12) · <img src="https://img.shields.io/badge/STATUS-DRAFT-d97706?style=flat-square" alt="Draft"/>
+- **VEYROST** — 3D service simulation prototype (historical) · <img src="https://img.shields.io/badge/STATUS-DRAFT-d97706?style=flat-square" alt="Draft"/>
 - **AURA** — [#2 · Mobile inference optimization](https://github.com/Khayom1/Aura/pull/2) · <img src="https://img.shields.io/badge/STATUS-OPEN-238636?style=flat-square" alt="Open"/>
 - **WAYLINE RADIO** — [#1 · Security and mobile-admin improvements](https://github.com/Khayom1/WAYLINE-RADIO/pull/1) · <img src="https://img.shields.io/badge/STATUS-DRAFT-d97706?style=flat-square" alt="Draft"/>
 
@@ -189,7 +189,7 @@ Selected pull requests currently visible on GitHub. Draft work is deliberately l
 
 - [Miss Minutes Assistant #82](https://github.com/Khayom1/Miss-Minutes-Assistant/pull/82) — merged test improvement for in-app update controls.
 - [SkillGuard #1](https://github.com/Khayom1/SkillGuard/pull/1) — merged fix for literal block content in Agent Skills frontmatter.
-- [is-a-dev/register #55071](https://github.com/is-a-dev/register/pull/55071) — merged upstream contribution adding the `veyrost.is-a.dev` subdomain.
+- [is-a-dev/register #55071](https://github.com/is-a-dev/register/pull/55071) — historical contribution adding the former VEYROST subdomain. The current official domain is [veyrost.com](https://veyrost.com/).
 
 [Browse all pull requests →](https://github.com/pulls?q=is%3Apr+author%3AKhayom1)
 
@@ -207,7 +207,7 @@ The following index distinguishes independent projects from forks. A fork is an 
 
 **VEYROST & interactive systems**
 
-[Veyrost](https://github.com/Khayom1/Veyrost) · [VEYROST-DEVKIT](https://github.com/Khayom1/VEYROST-DEVKIT) · [VEYROST-Winter-Live](https://github.com/Khayom1/VEYROST-Winter-Live) · [Scancam](https://github.com/Khayom1/Scancam)
+[VEYROST official site](https://veyrost.com/) · [VEYROST-DEVKIT](https://github.com/Khayom1/VEYROST-DEVKIT) · [VEYROST-Winter-Live](https://github.com/Khayom1/VEYROST-Winter-Live) · [Scancam](https://github.com/Khayom1/Scancam)
 
 **Developer tools & utilities**
 
@@ -276,7 +276,7 @@ The following index distinguishes independent projects from forks. A fork is an 
 <div align="center">
 
 <a href="https://github.com/Khayom1"><img src="https://img.shields.io/badge/GITHUB-REPOSITORIES-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub"/></a>
-<a href="https://veyrost.is-a.dev/"><img src="https://img.shields.io/badge/VEYROST-OFFICIAL_SITE-087f78?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=white" alt="Website"/></a>
+<a href="https://veyrost.com/"><img src="https://img.shields.io/badge/VEYROST-OFFICIAL_SITE-087f78?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=white" alt="Website"/></a>
 <a href="https://t.me/PrafesrX"><img src="https://img.shields.io/badge/TELEGRAM-MESSAGE-229ED9?style=for-the-badge&amp;logo=telegram&amp;logoColor=white" alt="Telegram"/></a>
 <a href="https://instagram.com/a_khayom"><img src="https://img.shields.io/badge/INSTAGRAM-FOLLOW-E4405F?style=for-the-badge&amp;logo=instagram&amp;logoColor=white" alt="Instagram"/></a>
 <a href="https://www.youtube.com/@veyrost"><img src="https://img.shields.io/badge/YOUTUBE-WATCH-FF0033?style=for-the-badge&amp;logo=youtube&amp;logoColor=white" alt="YouTube"/></a>
@@ -291,9 +291,9 @@ The following index distinguishes independent projects from forks. A fork is an 
 
 ## Media and project profiles
 
-- [Media & Press Center](https://veyrost.is-a.dev/press.html)
-- [SHAHRVAND](https://veyrost.is-a.dev/project-shahrvand.html)
-- [Project portfolio](https://veyrost.is-a.dev/portfolio.html)
+- [Media & Press Center](https://veyrost.com/press)
+- [SHAHRVAND](https://veyrost.com/projects/shahrvand)
+- [Project portfolio](https://veyrost.com/projects)
 
 
 **Personal website:** [English](https://khayom1.github.io/Khayom1/) · [Тоҷикӣ](https://khayom1.github.io/Khayom1/tg.html) · [Русский](https://khayom1.github.io/Khayom1/ru.html)
