@@ -139,6 +139,8 @@ A local-first developer toolkit for repository inspection, security checks, proj
 
 An independent software studio for websites, small apps, Telegram bots, scripts and automation. Larger projects start with a working MVP.
 
+The public site now includes an experimental **Studio workspace** candidate: a browser-local guest workspace with bounded project/backup validation and a restricted static HTML preview. It does not connect Git, databases, AI services or deployment, and is not presented as a production IDE.
+
 **Official site:** [veyrost.com](https://veyrost.com/) · [News and updates](https://veyrost.com/company)
 
 ---
