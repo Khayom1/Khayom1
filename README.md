@@ -7,8 +7,8 @@
 <td width="62%" valign="middle" align="left">
 
 <p><sub><b>VEYROST / ENGINEERING DIVISION</b> · <b>INDEPENDENT BUILDER</b></sub></p>
-<h1>KHAYOM</h1>
-<p><b>A B D U R A H M O N O V</b></p>
+<h1>Khayom Abdurahmonov</h1>
+<p><b>Founder of VEYROST</b></p>
 <p><b>AI SYSTEMS / ANDROID / SECURITY</b></p>
 <p>Building software that solves real problems.</p>
 <p><sub>DUSHANBE, TAJIKISTAN 🇹🇯 · VEYROST TECHNOLOGY</sub></p>
@@ -31,11 +31,13 @@
   <a href="mailto:prafessorittiloot@gmail.com"><img src="https://img.shields.io/badge/EMAIL-LET%27S_TALK-D14836?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Email"/></a>
 </p>
 
-**KHAYOM ABDURAHMONOV**
+*Independent software developer · Dentistry student · Tajikistan 🇹🇯*
 
-*Founder of VEYROST · Independent software developer · Dentistry student · Tajikistan 🇹🇯*
-
-[Official founder profile / EN](https://veyrost.com/person) · [Тоҷикӣ](https://veyrost.com/person-tg) · [Русский](https://veyrost.com/person-ru)
+<p>
+  <a lang="en" href="https://veyrost.com/person">Khayom Abdurahmonov, founder of VEYROST</a><br/>
+  <a lang="tg" href="https://veyrost.com/person-tg">Абдураҳмонов Хайём, муассиси VEYROST</a><br/>
+  <a lang="ru" href="https://veyrost.com/person-ru">Абдурахмонов Хайём, основатель VEYROST</a>
+</p>
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0b8278,50:55e6d5,100:0b8278&height=3&section=footer" width="100%" alt="Teal animated divider"/>
 
